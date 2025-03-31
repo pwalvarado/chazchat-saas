@@ -58,9 +58,7 @@ const variantIcon = {
   info: InfoIcon,
 };
 
-function TransitionLeft(props: any) {
-  return <Slide {...props} direction="left" />;
-}
+const TransitionLeft=(props: any)=> <Slide {...props} direction="left" />;
 
 type AppMessageViewProps = {
   className?: string;

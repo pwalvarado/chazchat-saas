@@ -1,5 +1,4 @@
 import React from 'react';
-import PropTypes from 'prop-types';
 import Box from '@mui/material/Box';
 
 type Props = {
@@ -55,7 +54,3 @@ const CourseSlider = ({ children }: Props) => {
 };
 
 export default CourseSlider;
-
-CourseSlider.propTypes = {
-  children: PropTypes.node.isRequired,
-};

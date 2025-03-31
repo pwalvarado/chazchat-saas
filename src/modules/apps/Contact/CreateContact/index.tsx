@@ -46,12 +46,11 @@ const CreateContact = (props: Props) => {
       sxStyle={{
         '& .MuiDialog-paperWidthSm': {
           maxWidth: 900,
-          height: 600,
         },
       }}
-      maxScrollHeight={600}
-      open={isAddContact}
+      maxScrollHeight={540}      open={isAddContact}
       onClose={() => handleAddContactClose()}
+
     >
       <Formik
         validateOnChange={true}

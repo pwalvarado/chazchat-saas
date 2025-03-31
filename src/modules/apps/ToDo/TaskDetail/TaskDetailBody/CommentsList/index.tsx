@@ -29,15 +29,6 @@ type Props = {
 };
 
 const CommentsList = ({ comments = [] }: Props) => {
-  const _scrollBarRef = useRef<any>(null);
-  useEffect(() => {
-    if (comments?.length > 0) {
-      if (_scrollBarRef?.current) {
-        const scrollEl = _scrollBarRef.current.getScrollElement();
-        scrollEl.scrollTop = scrollEl.scrollHeight;
-      }
-    }
-  }, [comments, _scrollBarRef]);
   return comments.length > 0 ? (
     <Box
       sx={{
@@ -47,7 +38,7 @@ const CommentsList = ({ comments = [] }: Props) => {
       <Box sx={{ mb: 4, fontWeight: Fonts.SEMI_BOLD }} component="h4">
         <IntlMessages id="common.comments" />
       </Box>
-      <StyledSimpleBarReact ref={_scrollBarRef}>
+      <StyledSimpleBarReact>
         <AppList
           data={comments}
           renderRow={(item, index) => (

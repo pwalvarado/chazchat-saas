@@ -751,11 +751,5 @@
   "sidebar.mui.lab.masonry": "Opere murarie",
   "sidebar.mui.lab.timeline": "Sequenza temporale",
   "sidebar.mui.lab.trapFocus": "Concentrazione trappola",
-  "sidebar.mui.lab.treeView": "Visualizzazione ad albero",
-  "customizer.customiseSidebar": "Personalizza il tema",
-  "customizer.customiseSidebarText": "Personalizza il tuo tema con queste opzioni.",
-  "customizer.sidebarMenuStyle": "Stile del menu",
-  "wall.groupCall": "Chiamata di gruppo",
-  "wall.videoCall": "Video chiamata",
-  "wall.likeTeam": "Mi piace squadra"
+  "sidebar.mui.lab.treeView": "Visualizzazione ad albero"
 }

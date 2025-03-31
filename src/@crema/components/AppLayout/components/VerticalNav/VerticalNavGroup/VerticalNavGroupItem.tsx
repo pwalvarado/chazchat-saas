@@ -1,5 +1,5 @@
 import React, { ReactNode } from 'react';
-import ListItem from '@mui/material/ListItem';
+import ListItemButton from '@mui/material/ListItemButton';
 import { Fonts } from '@crema/constants/AppEnums';
 import { alpha } from '@mui/material';
 
@@ -13,7 +13,7 @@ type VerticalNavGroupItemProps = {
 
 const VerticalNavGroupItem: React.FC<VerticalNavGroupItemProps> = ({ children, sidebarTextColor, level, ...rest }) => {
   return (
-    <ListItem
+    <ListItemButton
       sx={{
         height: 40,
         my: 0.25,
@@ -34,7 +34,7 @@ const VerticalNavGroupItem: React.FC<VerticalNavGroupItemProps> = ({ children, s
       {...rest}
     >
       {children}
-    </ListItem>
+    </ListItemButton>
   );
 };
 

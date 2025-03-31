@@ -15,11 +15,11 @@ const DialogProgrammatically = () => {
   const [uploadedFiles, setUploadedFiles] = useState<any>([]);
 
   useEffect(() => {
-    setUploadedFiles(dropzone.acceptedFiles);
+    setUploadedFiles([...acceptedFiles]);
   }, [acceptedFiles, dropzone.acceptedFiles]);
 
   const onDeleteUploadFile = (file: any) => {
-    acceptedFiles.splice(acceptedFiles.indexOf(file), 1);
+    [...acceptedFiles].splice([...acceptedFiles].indexOf(file), 1);
     setUploadedFiles([...acceptedFiles]);
   };
 
@@ -36,12 +36,12 @@ const DialogProgrammatically = () => {
         />
         <h4 style={{ marginTop: 10 }}>Rejected files</h4>
         <AppList
-          data={fileRejections}
+          data={[...fileRejections]}
           renderRow={(file, index) => (
             <FileRow
               key={index + file.path}
               file={file}
-              onDeleteUploadFile={() => fileRejections.splice(fileRejections.indexOf(file), 1)}
+              onDeleteUploadFile={() => [...fileRejections].splice([...fileRejections].indexOf(file), 1)}
             />
           )}
         />

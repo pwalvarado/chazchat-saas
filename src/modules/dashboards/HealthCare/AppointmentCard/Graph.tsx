@@ -1,6 +1,5 @@
 import React from 'react';
 import { Bar, BarChart, ResponsiveContainer } from 'recharts';
-import PropTypes from 'prop-types';
 
 type Props = {
   data: {
@@ -21,8 +20,3 @@ const Graph = ({ data = [], color }: Props) => {
 };
 
 export default Graph;
-
-Graph.propTypes = {
-  data: PropTypes.array,
-  color: PropTypes.string,
-};

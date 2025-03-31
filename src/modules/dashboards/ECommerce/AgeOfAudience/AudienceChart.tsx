@@ -1,6 +1,5 @@
 import React from 'react';
 import { Cell, Pie, PieChart, ResponsiveContainer, Tooltip } from 'recharts';
-import PropTypes from 'prop-types';
 import { AgeOfAudienceType } from '@crema/types/models/dashboards/Ecommerce';
 
 const RADIAN = Math.PI / 180;
@@ -72,7 +71,3 @@ const AudienceChart = ({ audienceData }: Props) => {
   );
 };
 export default AudienceChart;
-
-AudienceChart.propTypes = {
-  audienceData: PropTypes.array,
-};

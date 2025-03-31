@@ -1,6 +1,5 @@
 import React from 'react';
 import { GoogleMap } from '@react-google-maps/api';
-import PropTypes from 'prop-types';
 //
 
 /*
@@ -37,6 +36,3 @@ const SimpleMap = ({ styleName }: Props) => {
 };
 
 export default SimpleMap;
-SimpleMap.propTypes = {
-  styleName: PropTypes.string,
-};

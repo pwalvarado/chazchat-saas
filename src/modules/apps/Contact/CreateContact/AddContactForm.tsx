@@ -21,6 +21,10 @@ import { useContactContext } from '../../context/ContactContextProvider';
 
 const HeaderWrapper = styled('div')(({ theme }) => {
   return {
+    backgroundColor: theme.palette.background.paper,
+    position: 'sticky',
+    top: 0,
+    zIndex: 1000,
     padding: 20,
     marginLeft: -24,
     marginRight: -24,
@@ -38,6 +42,19 @@ const HeaderWrapper = styled('div')(({ theme }) => {
   };
 });
 
+
+const FooterWrapper = styled('div')(({ theme }) => {
+  return {
+    backgroundColor: theme.palette.background.paper,
+    position: 'sticky',
+    zIndex: 1000,
+    bottom: 0,
+    padding: '20px 20px 0px 20px',
+    textAlign: 'right',
+    width: 'auto',
+    margin: '-20px -24px -24px -20px',
+  };
+});
 const AvatarViewWrapper = styled('div')(({ theme }) => {
   return {
     position: 'relative',
@@ -350,13 +367,7 @@ const AddContactForm = (props: Props) => {
           />
         </div>
       </Box>
-      <Box
-        sx={{
-          pb: 4,
-          mx: -1,
-          textAlign: 'right',
-        }}
-      >
+      <FooterWrapper>
         <Button
           sx={{
             position: 'relative',
@@ -368,7 +379,7 @@ const AddContactForm = (props: Props) => {
         >
           <IntlMessages id="common.save" />
         </Button>
-      </Box>
+      </FooterWrapper>
     </Form>
   );
 };

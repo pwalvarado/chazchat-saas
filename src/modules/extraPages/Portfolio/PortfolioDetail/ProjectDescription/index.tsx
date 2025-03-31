@@ -2,7 +2,6 @@ import React from 'react';
 import { Box, Grid, Typography } from '@mui/material';
 import AppGridContainer from '@crema/components/AppGridContainer';
 import IntlMessages from '@crema/helpers/IntlMessages';
-import PropTypes from 'prop-types';
 import Button from '@mui/material/Button';
 import { Fonts } from '@crema/constants/AppEnums';
 import { ProjectDescriptionType } from '@crema/types/models/extrapages/Portfolio';
@@ -130,7 +129,3 @@ const ProjectDescription = ({ projectDescription }: Props) => {
 };
 
 export default ProjectDescription;
-
-ProjectDescription.propTypes = {
-  projectDescription: PropTypes.object,
-};

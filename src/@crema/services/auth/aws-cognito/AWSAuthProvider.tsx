@@ -1,5 +1,5 @@
 'use client';
-import React, { createContext, ReactNode, useContext, useEffect, useMemo, useState } from 'react';
+import React, { createContext, ReactNode, useContext, useEffect, useState } from 'react';
 import { Amplify } from 'aws-amplify';
 import {
   getCurrentUser,
@@ -72,10 +72,10 @@ const AwsAuthProvider: React.FC<AwsAuthProviderProps> = ({ children }) => {
   const infoViewActionsContext = useInfoViewActionsContext();
   const router = useRouter();
 
-  const auth = useMemo(() => {
+  const auth = () => {
     Amplify.configure(awsConfig);
     return Amplify;
-  }, []);
+  };
 
   useEffect(() => {
     // auth

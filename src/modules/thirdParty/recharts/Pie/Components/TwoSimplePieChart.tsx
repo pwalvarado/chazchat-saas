@@ -1,5 +1,4 @@
 import React from 'react';
-import PropTypes from 'prop-types';
 import { Pie, PieChart, ResponsiveContainer, Tooltip } from 'recharts';
 import { data01, data02 } from './data';
 
@@ -22,7 +21,5 @@ const TwoSimplePieChart = () => (
   </ResponsiveContainer>
 );
 
-TwoSimplePieChart.propTypes = {
-  dataKey: PropTypes.node,
-};
+
 export default TwoSimplePieChart;

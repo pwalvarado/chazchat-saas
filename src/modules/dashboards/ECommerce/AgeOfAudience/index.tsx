@@ -1,7 +1,6 @@
 import React from 'react';
 import AudienceChart from './AudienceChart';
 import { Box } from '@mui/material';
-import PropTypes from 'prop-types';
 import { useIntl } from 'react-intl';
 import AudienceCell from './AudienceCell';
 import AppCard from '@crema/components/AppCard';
@@ -44,7 +43,3 @@ const AgeOfAudience = ({ audienceData }: Props) => {
 };
 
 export default AgeOfAudience;
-
-AgeOfAudience.propTypes = {
-  audienceData: PropTypes.array,
-};

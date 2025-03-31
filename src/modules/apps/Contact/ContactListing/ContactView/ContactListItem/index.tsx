@@ -4,7 +4,6 @@ import Checkbox from '@mui/material/Checkbox';
 import Avatar from '@mui/material/Avatar';
 import LabelOutlinedIcon from '@mui/icons-material/LabelOutlined';
 import Box from '@mui/material/Box';
-import PropTypes from 'prop-types';
 import clsx from 'clsx';
 import AppsStarredIcon from '@crema/components/AppsStarredIcon';
 import { Fonts } from '@crema/constants/AppEnums';
@@ -250,14 +249,3 @@ const ContactListItem = ({
 };
 
 export default ContactListItem;
-
-ContactListItem.propTypes = {
-  contact: PropTypes.object.isRequired,
-  labelList: PropTypes.array,
-  onChangeCheckedContacts: PropTypes.func,
-  checkedContacts: PropTypes.array,
-  onChangeStarred: PropTypes.func,
-  onSelectContactsForDelete: PropTypes.func,
-  onViewContactDetail: PropTypes.func,
-  onOpenEditContact: PropTypes.func,
-};

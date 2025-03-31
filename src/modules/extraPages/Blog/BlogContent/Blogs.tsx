@@ -1,6 +1,5 @@
 import React from 'react';
 import BlogCard from './BlogCard';
-import PropTypes from 'prop-types';
 import AppGrid from '@crema/components/AppGrid';
 import type { BlogContentType } from '@crema/types/models/extrapages/Blog';
 import { useRouter } from 'next/navigation';
@@ -34,7 +33,3 @@ const Blogs = ({ blogs }: Props) => {
 };
 
 export default Blogs;
-
-Blogs.propTypes = {
-  blogs: PropTypes.array,
-};

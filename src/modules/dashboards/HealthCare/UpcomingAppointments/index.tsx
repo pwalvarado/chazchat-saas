@@ -4,7 +4,6 @@ import AppCard from '@crema/components/AppCard';
 import AppList from '@crema/components/AppList';
 import AppointmentCell from './AppointmentCell';
 import AppScrollbar from '@crema/components/AppScrollbar';
-import PropTypes from 'prop-types';
 import type { UpcomingAppointmentType } from '@crema/types/models/dashboards/HealthCare';
 
 type Props = {
@@ -30,7 +29,3 @@ const UpcomingAppointments = ({ data }: Props) => {
 };
 
 export default UpcomingAppointments;
-
-UpcomingAppointments.propTypes = {
-  data: PropTypes.array.isRequired,
-};

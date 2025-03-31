@@ -5,7 +5,6 @@ import ProductCell from './ProductCell';
 
 import AppScrollbar from '@crema/components/AppScrollbar';
 import AppSelect from '@crema/components/AppSelect';
-import PropTypes from 'prop-types';
 import AppGrid from '@crema/components/AppGrid';
 import { PopularProductType } from '@crema/types/models/dashboards/Ecommerce';
 
@@ -50,7 +49,3 @@ const PopularProducts = ({ popularProducts }: Props) => {
 };
 
 export default PopularProducts;
-
-PopularProducts.propTypes = {
-  popularProducts: PropTypes.array,
-};

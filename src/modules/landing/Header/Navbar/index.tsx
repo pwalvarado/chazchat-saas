@@ -27,7 +27,7 @@ const NavBar = () => {
   const [isScroll, setScroll] = useState(false);
   const [open, setOpen] = useState(false);
   const { isAuthenticated } = useAuthUser();
-  window.onscroll = function () {
+  window.onscroll = ()=> {
     myFunction();
   };
 

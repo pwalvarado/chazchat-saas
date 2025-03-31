@@ -1,6 +1,5 @@
 import React from 'react';
 import { Box, Typography } from '@mui/material';
-import PropTypes from 'prop-types';
 import { AgeOfAudienceType } from '@crema/types/models/dashboards/Ecommerce';
 
 type Props = {
@@ -39,7 +38,3 @@ const AudienceCell = ({ audience }: Props) => {
 };
 
 export default AudienceCell;
-
-AudienceCell.propTypes = {
-  audience: PropTypes.object,
-};

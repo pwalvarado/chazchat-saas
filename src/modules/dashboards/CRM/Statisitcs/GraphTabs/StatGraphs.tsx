@@ -1,6 +1,5 @@
 import React from 'react';
 import { Area, AreaChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis } from 'recharts';
-import PropTypes from 'prop-types';
 import { useThemeContext } from '@crema/context/AppContextProvider/ThemeContextProvider';
 
 const StatGraphs = ({ data = [] }) => {
@@ -32,7 +31,3 @@ const StatGraphs = ({ data = [] }) => {
 };
 
 export default StatGraphs;
-
-StatGraphs.propTypes = {
-  data: PropTypes.array,
-};

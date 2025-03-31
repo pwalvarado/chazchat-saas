@@ -1,5 +1,4 @@
 import React from 'react';
-import PropTypes from 'prop-types';
 import { alpha, Box } from '@mui/material';
 import { ThemeStyleRadius } from '@crema/constants/AppEnums';
 
@@ -52,7 +51,3 @@ const BlogDetailHeaderWrapper = ({ children }: Props) => {
 };
 
 export default BlogDetailHeaderWrapper;
-
-BlogDetailHeaderWrapper.propTypes = {
-  children: PropTypes.node,
-};

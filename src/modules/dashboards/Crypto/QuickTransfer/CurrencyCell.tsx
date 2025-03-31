@@ -2,7 +2,6 @@ import React from 'react';
 import Box from '@mui/material/Box';
 import Avatar from '@mui/material/Avatar';
 import MenuItem from '@mui/material/MenuItem';
-import PropTypes from 'prop-types';
 import type { CoinList2Type } from '@crema/types/models/dashboards/Crypto';
 
 const CurrencyCell = (coin: CoinList2Type) => {
@@ -55,7 +54,3 @@ const CurrencyCell = (coin: CoinList2Type) => {
 };
 
 export default CurrencyCell;
-
-CurrencyCell.propTypes = {
-  coin: PropTypes.object,
-};

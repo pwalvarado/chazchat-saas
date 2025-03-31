@@ -2,7 +2,6 @@ import React from 'react';
 import Table from '@mui/material/Table';
 import TableHead from '@mui/material/TableHead';
 import TableBody from '@mui/material/TableBody';
-import PropTypes from 'prop-types';
 import AppTableContainer from '@crema/components/AppTableContainer';
 import AppScrollbar from '@crema/components/AppScrollbar';
 
@@ -34,7 +33,3 @@ const OrderTable = ({ orderData = [] }: Props) => {
 };
 
 export default OrderTable;
-
-OrderTable.propTypes = {
-  orderData: PropTypes.array,
-};

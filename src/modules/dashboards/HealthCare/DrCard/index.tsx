@@ -1,7 +1,6 @@
 import React from 'react';
 import AppCard from '@crema/components/AppCard';
 import { Box } from '@mui/material';
-import PropTypes from 'prop-types';
 import Image from 'next/image';
 
 import { styled } from '@mui/material/styles';
@@ -98,7 +97,3 @@ const DrCard = ({ data }: Props) => {
 };
 
 export default DrCard;
-
-DrCard.propTypes = {
-  data: PropTypes.object,
-};

@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { Grow, Icon, IconButton, List, ListItem, ListItemText, Paper } from '@mui/material';
+import React, { useRef, useState } from 'react';
+import { Grow, Icon, IconButton, List, ListItemButton, ListItemText, Paper } from '@mui/material';
 import clsx from 'clsx';
 import { Manager, Popper, Reference } from 'react-popper';
 import HorizontalCollapse from './HorizontalCollapse';
@@ -20,12 +20,13 @@ const HorizontalGroup: React.FC<HorizontalCollapseProps> = (props) => {
   const [opened, setOpened] = useState<boolean>(false);
   const { item, nestedLevel } = props;
   const pathname = usePathname();
+  const itemRef = useRef(null);
 
   const handleToggle = (open: boolean) => {
     setOpened(open);
   };
 
-  function isUrlInChildren(parent: RouterConfigData, url: string) {
+  const isUrlInChildren=(parent: RouterConfigData, url: string)=> {
     if (!parent.children) {
       return false;
     }
@@ -47,49 +48,44 @@ const HorizontalGroup: React.FC<HorizontalCollapseProps> = (props) => {
 
   return (
     <Manager>
-      <Reference>
-        {({ ref }) => (
-          <ListItem
-            ref={ref}
-            className={clsx('navItem', isUrlInChildren(item, pathname) && 'active')}
-            onMouseEnter={() => handleToggle(true)}
-            onMouseLeave={() => handleToggle(false)}
-          >
-            {item.icon && (
-              <Icon color="action" className="navLinkIcon">
-                {item.icon}
-              </Icon>
-            )}
-            <ListItemText
-              primary={<IntlMessages id={item.messageId} />}
-              sx={{
-                fontWeight: Fonts.MEDIUM,
-              }}
-            />
-            {nestedLevel > 0 && (
-              <IconButton
-                sx={{
-                  ml: 2,
-                }}
-                disableRipple
-              >
-                <Icon
-                  sx={{
-                    fontSize: 18,
-                  }}
-                  className="arrow-icon"
-                >
-                  keyboard_arrow_right
-                </Icon>
-              </IconButton>
-            )}
-          </ListItem>
+      <ListItemButton
+        ref={itemRef}
+        className={clsx('navItem', isUrlInChildren(item, pathname) && 'active')}
+        onMouseEnter={() => handleToggle(true)}
+        onMouseLeave={() => handleToggle(false)}
+      >
+        {item.icon && (
+          <Icon color="action" className="navLinkIcon">
+            {item.icon}
+          </Icon>
         )}
-      </Reference>
-      {/*<ClientOnlyPortal selector='#root'>*/}
-      <Popper placement={nestedLevel === 0 ? 'bottom-start' : 'right'}>
-        {({ ref, style, placement }) =>
-          opened && (
+        <ListItemText
+          primary={<IntlMessages id={item.messageId} />}
+          sx={{
+            fontWeight: Fonts.MEDIUM,
+          }}
+        />
+        {nestedLevel > 0 && (
+          <IconButton
+            sx={{
+              ml: 2,
+            }}
+            disableRipple
+          >
+            <Icon
+              sx={{
+                fontSize: 18,
+              }}
+              className="arrow-icon"
+            >
+              keyboard_arrow_right
+            </Icon>
+          </IconButton>
+        )}
+      </ListItemButton>
+      {opened && (
+        <Popper placement={nestedLevel === 0 ? 'bottom-start' : 'right'} referenceElement={itemRef.current!}>
+          {({ ref, style, placement }) => (
             <Box
               ref={ref}
               sx={{
@@ -127,9 +123,9 @@ const HorizontalGroup: React.FC<HorizontalCollapseProps> = (props) => {
                 </Paper>
               </Grow>
             </Box>
-          )
-        }
-      </Popper>
+          )}
+        </Popper>
+      )}
       {/*</ClientOnlyPortal>*/}
     </Manager>
   );

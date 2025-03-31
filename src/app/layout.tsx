@@ -20,9 +20,9 @@ const clientSideEmotionCache = createEmotionCache();
 type Props = {
   children: React.ReactNode;
 };
-export default function RootLayout({ children }: Props) {
+const RootLayout=({ children }: Props)=> {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
         <link
           href="https://fonts.googleapis.com/css2?family=Be Vietnam:wght@100;200;300;400;500;600&display=swap"
@@ -35,7 +35,7 @@ export default function RootLayout({ children }: Props) {
           src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBtgCpqXBu7Mdl2bzhhHnutAroyEteQo9s&v=3.exp&libraries=geometry,drawing,places"
         />
       </head>
-      <body>
+      <body suppressHydrationWarning>
         <CacheProvider value={clientSideEmotionCache}>
           <AppContextProvider>
             <AppThemeProvider>
@@ -59,3 +59,4 @@ export default function RootLayout({ children }: Props) {
     </html>
   );
 }
+export default RootLayout

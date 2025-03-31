@@ -1,6 +1,5 @@
 import React, { ReactNode } from 'react';
 import { Box } from '@mui/material';
-import PropsTypes from 'prop-types';
 import AppScrollbar from '@crema/components/AppScrollbar';
 
 type HorHeaderFixedContainerProps = {
@@ -74,7 +73,3 @@ const HorHeaderFixedContainer: React.FC<HorHeaderFixedContainerProps> = ({ child
 };
 
 export default HorHeaderFixedContainer;
-
-HorHeaderFixedContainer.propTypes = {
-  children: PropsTypes.node,
-};

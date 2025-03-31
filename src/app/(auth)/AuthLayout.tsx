@@ -1,9 +1,8 @@
 import React from 'react';
 import Box from '@mui/material/Box';
-import PropTypes from 'prop-types';
 import AuthWrapper from '../../modules/auth/AuthWrapper';
 
-export default function AuthLayout({ children }: any) {
+const AuthLayout=({ children }: any)=> {
   return (
     <Box
       sx={{
@@ -31,6 +30,5 @@ export default function AuthLayout({ children }: any) {
     </Box>
   );
 }
-AuthLayout.propTypes = {
-  children: PropTypes.node,
-};
+
+export default AuthLayout

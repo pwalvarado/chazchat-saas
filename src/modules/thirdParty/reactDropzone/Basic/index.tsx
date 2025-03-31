@@ -10,11 +10,11 @@ const Basic = () => {
   const [uploadedFiles, setUploadedFiles] = useState<any>([]);
 
   useEffect(() => {
-    setUploadedFiles(dropzone.acceptedFiles);
+    setUploadedFiles([...dropzone.acceptedFiles]);
   }, [dropzone.acceptedFiles]);
 
   const onDeleteUploadFile = (file: any) => {
-    dropzone.acceptedFiles.splice(dropzone.acceptedFiles.indexOf(file), 1);
+    [...dropzone.acceptedFiles].splice([...dropzone.acceptedFiles].indexOf(file), 1);
     setUploadedFiles([...dropzone.acceptedFiles]);
   };
 

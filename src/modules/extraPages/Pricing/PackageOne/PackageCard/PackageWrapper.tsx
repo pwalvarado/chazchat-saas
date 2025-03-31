@@ -1,5 +1,4 @@
 import React from 'react';
-import PropTypes from 'prop-types';
 import { Box, useTheme } from '@mui/material';
 import { Fonts, ThemeStyleRadius } from '@crema/constants/AppEnums';
 
@@ -39,7 +38,3 @@ const PackageWrapper = ({ children, ...rest }: Props) => {
 };
 
 export default PackageWrapper;
-
-PackageWrapper.propTypes = {
-  children: PropTypes.node,
-};

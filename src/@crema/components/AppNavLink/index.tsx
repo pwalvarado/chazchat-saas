@@ -8,15 +8,12 @@ type AppNavLinkProps = {
   [x: string]: any;
 };
 
-const AppNavLink: React.FC<AppNavLinkProps> = React.forwardRef(function AppNavLink(
-  { activeClassName, className, ...rest },
-  ref: Ref<HTMLAnchorElement>,
-) {
+const AppNavLink: React.FC<AppNavLinkProps> = ({ activeClassName, className, ref, ...rest }) => {
   return (
     <Link ref={ref} href={rest.to} {...rest}>
       {rest.children}
     </Link>
   );
-});
+};
 
 export default AppNavLink;

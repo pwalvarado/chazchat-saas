@@ -3,7 +3,6 @@ import Box from '@mui/material/Box';
 import Avatar from '@mui/material/Avatar';
 import TextField from '@mui/material/TextField';
 import EmojiEmotionsOutlinedIcon from '@mui/icons-material/EmojiEmotionsOutlined';
-import PropTypes from 'prop-types';
 import IconButton from '@mui/material/IconButton';
 import AttachFileIcon from '@mui/icons-material/AttachFile';
 import { useDropzone } from 'react-dropzone';
@@ -201,10 +200,3 @@ const AddComment = ({ postId, wallData, setPostList }: Props) => {
 };
 
 export default AddComment;
-
-AddComment.propTypes = {
-  sendFileMessage: PropTypes.func,
-  setPostList: PropTypes.func,
-  postId: PropTypes.number,
-  wallData: PropTypes.object,
-};

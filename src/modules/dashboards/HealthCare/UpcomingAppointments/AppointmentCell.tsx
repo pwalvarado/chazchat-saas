@@ -1,7 +1,6 @@
 import React from 'react';
 import Box from '@mui/material/Box';
 import Avatar from '@mui/material/Avatar';
-import PropTypes from 'prop-types';
 import { Typography } from '@mui/material';
 import type { UpcomingAppointmentType } from '@crema/types/models/dashboards/HealthCare';
 import { Fonts } from '@crema/constants/AppEnums';
@@ -73,7 +72,3 @@ const AppointmentCell = ({ appointment }: Props) => {
 };
 
 export default AppointmentCell;
-
-AppointmentCell.propTypes = {
-  appointment: PropTypes.object.isRequired,
-};

@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo } from 'react';
+import React, { useEffect } from 'react';
 import { Icon, ListItemText } from '@mui/material';
 import clsx from 'clsx';
 import AppBadge from '../../../../AppBadge';
@@ -19,10 +19,8 @@ type VerticalItemProps = {
 const VerticalItem: React.FC<VerticalItemProps> = ({ level, item }) => {
   const { user } = useAuthUser();
   const pathname = usePathname();
-  const hasPermission = useMemo(
-    () => checkPermission(item.permittedRole, user?.role),
-    [item.permittedRole, user?.role],
-  );
+  const hasPermission =
+    () => checkPermission(item.permittedRole, user?.role);
 
   useEffect(() => {
     if ((process as any).browser && pathname === item.url && document.getElementById(pathname)) {
@@ -78,4 +76,4 @@ const VerticalItem: React.FC<VerticalItemProps> = ({ level, item }) => {
   );
 };
 
-export default React.memo(VerticalItem);
+export default VerticalItem;

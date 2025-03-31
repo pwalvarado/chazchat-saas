@@ -2,7 +2,6 @@ import React from 'react';
 import Box from '@mui/material/Box';
 import IntlMessages from '@crema/helpers/IntlMessages';
 import { FiFacebook, FiTwitter } from 'react-icons/fi';
-import PropTypes from 'prop-types';
 import { Fonts } from '@crema/constants/AppEnums';
 import { ContactObjType } from '@crema/types/models/apps/Contact';
 
@@ -89,6 +88,4 @@ const SocialMedia = (props: Props) => {
 
 export default SocialMedia;
 
-SocialMedia.propTypes = {
-  contact: PropTypes.object.isRequired,
-};
+

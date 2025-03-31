@@ -36,6 +36,7 @@ const AddNewTask = ({ isAddTaskOpen, onCloseAddTask, selectedDate }: Props) => {
       open={isAddTaskOpen}
       onClose={() => onCloseAddTask()}
       title={<IntlMessages id="todo.addNewTask" />}
+      maxScrollHeight={540}
     >
       <Formik
         validateOnChange={true}

@@ -1,6 +1,5 @@
 import React from 'react';
 import AppCard from '@crema/components/AppCard';
-import PropTypes from 'prop-types';
 import StoriesItem from './StoriesItem';
 import { useIntl } from 'react-intl';
 import { Box } from '@mui/material';
@@ -44,7 +43,3 @@ const Stories = ({ stories }: Props) => {
 };
 
 export default Stories;
-
-Stories.propTypes = {
-  stories: PropTypes.array,
-};

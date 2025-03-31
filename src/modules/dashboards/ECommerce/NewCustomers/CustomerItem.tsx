@@ -1,7 +1,6 @@
 import React from 'react';
 import Box from '@mui/material/Box';
 import Avatar from '@mui/material/Avatar';
-import PropTypes from 'prop-types';
 import IconButton from '@mui/material/IconButton';
 import MoreVertIcon from '@mui/icons-material/MoreVert';
 import { Fonts } from '@crema/constants/AppEnums';
@@ -100,7 +99,3 @@ const CustomerItem = ({ item }: Props) => {
 };
 
 export default CustomerItem;
-
-CustomerItem.propTypes = {
-  item: PropTypes.object.isRequired,
-};

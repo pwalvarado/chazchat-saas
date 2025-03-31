@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import Avatar from '@mui/material/Avatar';
 import Box from '@mui/material/Box';
-import PropTypes from 'prop-types';
 import AppDialog from '@crema/components/AppDialog';
 import AppGridContainer from '@crema/components/AppGridContainer';
 import Grid from '@mui/material/Grid';
@@ -137,12 +136,3 @@ const ContactDetail = (props: Props) => {
 };
 
 export default ContactDetail;
-
-ContactDetail.propTypes = {
-  isShowDetail: PropTypes.bool.isRequired,
-  onShowDetail: PropTypes.func.isRequired,
-  selectedContact: PropTypes.object,
-  onSelectContactsForDelete: PropTypes.func,
-  onChangeStarred: PropTypes.func,
-  onOpenEditContact: PropTypes.func,
-};

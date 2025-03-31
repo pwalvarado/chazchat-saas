@@ -6,7 +6,6 @@ import Chip from '@mui/material/Chip';
 import IntlMessages from '@crema/helpers/IntlMessages';
 import { useIntl } from 'react-intl';
 import Box from '@mui/material/Box';
-import PropTypes from 'prop-types';
 import Button from '@mui/material/Button';
 import { useAuthUser } from '@crema/hooks/AuthHooks';
 import AppTextField from '@crema/components/AppFormComponents/AppTextField';
@@ -23,8 +22,7 @@ import JoditEditor from 'jodit-react';
 const config = {
   readonly: false, // all options from https://xdsoft.net/jodit/doc/
   toolbar: true,
-  minHeight: 300,
-  maxHeight: 500,
+  height: 300,
   buttons: [
     'source',
     '|',
@@ -71,7 +69,7 @@ const config = {
       Authorization: 'Bearer <JSON Web Token>',
     },
 
-    process: function (resp: any) {
+    process: (resp: any)=> {
       return {
         files: resp.data,
       };
@@ -154,6 +152,7 @@ const ComposeMail = (props: Props) => {
       open={isComposeMail}
       onClose={() => onCloseComposeMail(false)}
       title={<IntlMessages id="mailApp.compose" />}
+      maxScrollHeight={540}
     >
       <Formik
         initialValues={{
@@ -369,8 +368,3 @@ const ComposeMail = (props: Props) => {
 };
 
 export default ComposeMail;
-
-ComposeMail.propTypes = {
-  isComposeMail: PropTypes.bool.isRequired,
-  onCloseComposeMail: PropTypes.func.isRequired,
-};

@@ -16,7 +16,7 @@ const EditClients = () => {
   const [{ apiData: selectedClient }] = useGetDataApi<ClientType>(
     'invoice/clients/detail',
     {} as ClientType,
-    { id: all[0] },
+    { id: all![0] },
     true,
   );
 

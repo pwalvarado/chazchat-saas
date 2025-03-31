@@ -1,6 +1,5 @@
 import React from 'react';
 import { Box, Typography } from '@mui/material';
-import PropTypes from 'prop-types';
 import { Fonts } from '@crema/constants/AppEnums';
 import { IntroDuctioListnData } from '@crema/fakedb/extraPages';
 import Image from 'next/image';
@@ -40,7 +39,3 @@ const IntroductionItem = ({ data }: IntroductionProps) => {
 };
 
 export default IntroductionItem;
-
-IntroductionItem.propTypes = {
-  data: PropTypes.object,
-};

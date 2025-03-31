@@ -1,5 +1,5 @@
 import React from 'react';
-import { Icon, ListItem, ListItemText } from '@mui/material';
+import { Icon, ListItemButton, ListItemText } from '@mui/material';
 import { usePathname } from 'next/navigation';
 import clsx from 'clsx';
 import IntlMessages from '@crema/helpers/IntlMessages';
@@ -19,10 +19,7 @@ const HorizontalItem: React.FC<HorizontalItemProps> = (props) => {
   const { item, dense } = props;
 
   const pathname = usePathname();
-  const active = isUrlInChildren(item, pathname);
-  const { sidebarMenuSelectedBgColor, sidebarMenuSelectedTextColor } = useSidebarContext();
-
-  function isUrlInChildren(parent: RouterConfigData, url: string) {
+  const isUrlInChildren=(parent: RouterConfigData, url: string)=> {
     if (!parent.children) {
       return false;
     }
@@ -41,10 +38,14 @@ const HorizontalItem: React.FC<HorizontalItemProps> = (props) => {
 
     return false;
   }
+  const active = isUrlInChildren(item, pathname);
+  const { sidebarMenuSelectedBgColor, sidebarMenuSelectedTextColor } = useSidebarContext();
+
+
 
   return (
     <Link href={item.url as string} style={{ textDecoration: 'none' }}>
-      <ListItem
+      <ListItemButton
         className={clsx('navItemSubmenu', dense && 'dense', {
           active: item.url === pathname,
         })}
@@ -111,7 +112,7 @@ const HorizontalItem: React.FC<HorizontalItemProps> = (props) => {
             />
           </Box>
         )}
-      </ListItem>
+      </ListItemButton>
     </Link>
   );
 };

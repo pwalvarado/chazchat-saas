@@ -1,7 +1,6 @@
 import React from 'react';
 import TableCell from '@mui/material/TableCell';
 import TableRow from '@mui/material/TableRow';
-import PropTypes from 'prop-types';
 import Avatar from '@mui/material/Avatar';
 import { Typography } from '@mui/material';
 import { styled } from '@mui/material/styles';
@@ -102,7 +101,3 @@ const TableItem = (props: Props) => {
 };
 
 export default TableItem;
-
-TableItem.propTypes = {
-  data: PropTypes.object.isRequired,
-};

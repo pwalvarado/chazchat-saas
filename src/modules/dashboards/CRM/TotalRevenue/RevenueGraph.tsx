@@ -1,6 +1,5 @@
 import React from 'react';
 import { Line, LineChart, ResponsiveContainer } from 'recharts';
-import PropTypes from 'prop-types';
 type Props = {
   data: any[];
 };

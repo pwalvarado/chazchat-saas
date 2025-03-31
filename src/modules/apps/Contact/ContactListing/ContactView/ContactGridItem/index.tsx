@@ -6,7 +6,6 @@ import PhoneOutlinedIcon from '@mui/icons-material/PhoneOutlined';
 import BusinessIcon from '@mui/icons-material/Business';
 import IntlMessages from '@crema/helpers/IntlMessages';
 import Box from '@mui/material/Box';
-import PropTypes from 'prop-types';
 import { blue } from '@mui/material/colors';
 import { Fonts } from '@crema/constants/AppEnums';
 import ItemMenu from '../ItemMenu';
@@ -204,13 +203,3 @@ const ContactGridItem = (props: Props) => {
 };
 
 export default ContactGridItem;
-
-ContactGridItem.propTypes = {
-  contact: PropTypes.object.isRequired,
-  onChangeCheckedContacts: PropTypes.func,
-  checkedContacts: PropTypes.array,
-  onChangeStarred: PropTypes.func,
-  onSelectContactsForDelete: PropTypes.func,
-  onOpenEditContact: PropTypes.func,
-  onViewContactDetail: PropTypes.func,
-};

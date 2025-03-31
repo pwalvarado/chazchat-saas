@@ -72,12 +72,15 @@ const TaskDetailBody = (props: Props) => {
 
   const onAddComments = () => {
     const task = selectedTask;
-    task.comments = task.comments.concat({
-      comment: comment,
-      name: user.displayName ? user.displayName : 'User',
-      image: user.photoURL,
-      date: getDateObject().format('ll'),
-    });
+    task.comments = [
+      {
+        comment: comment,
+        name: user.displayName ? user.displayName : 'User',
+        image: user.photoURL,
+        date: getDateObject().format('ll'),
+      },
+      ...task.comments,
+    ];
     putDataApi<TodoType>('todo/task', infoViewActionsContext, {
       task,
     })

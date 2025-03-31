@@ -5,7 +5,6 @@ import Avatar from '@mui/material/Avatar';
 import PersonIcon from '@mui/icons-material/Person';
 import { useIntl } from 'react-intl';
 import { Fonts } from '@crema/constants/AppEnums';
-import PropTypes from 'prop-types';
 import { ProfileType } from '@crema/types/models/dashboards/Academy';
 import Image from 'next/image';
 
@@ -176,7 +175,3 @@ const MyProfile = ({ profile }: Props) => {
 };
 
 export default MyProfile;
-
-MyProfile.propTypes = {
-  profile: PropTypes.object,
-};

@@ -2,14 +2,13 @@ import React, { ChangeEvent } from 'react';
 import Box from '@mui/material/Box';
 import Tabs from '@mui/material/Tabs';
 import Tab from '@mui/material/Tab';
-import PropTypes from 'prop-types';
 import AppCard from '@crema/components/AppCard';
 import IntlMessages from '@crema/helpers/IntlMessages';
 import ExchangeForm from './ExchangeForm';
 import { BuySellType } from '@crema/types/models/dashboards/Crypto';
 import { SelectChangeEvent } from '@mui/material';
 
-function TabPanel(props: any) {
+const TabPanel=(props: any)=> {
   const { children, value, index, ...other } = props;
 
   return (
@@ -25,13 +24,8 @@ function TabPanel(props: any) {
   );
 }
 
-TabPanel.propTypes = {
-  children: PropTypes.node,
-  index: PropTypes.number.isRequired,
-  value: PropTypes.number.isRequired,
-};
 
-function a11yProps(index: number) {
+const a11yProps=(index: number)=> {
   return {
     id: `simple-tab-${index}`,
     'aria-controls': `simple-tabpanel-${index}`,
@@ -106,6 +100,4 @@ const BuySell = ({ buySell }: Props) => {
 
 export default BuySell;
 
-BuySell.propTypes = {
-  buySell: PropTypes.object,
-};
+

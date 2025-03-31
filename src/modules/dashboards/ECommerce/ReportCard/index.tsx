@@ -1,7 +1,6 @@
 import React from 'react';
 import AppCard from '@crema/components/AppCard';
 import { alpha, Icon, IconButton } from '@mui/material';
-import PropTypes from 'prop-types';
 import Typography from '@mui/material/Typography';
 import StatGraphs from './StatGraphs';
 import Box from '@mui/material/Box';
@@ -99,7 +98,3 @@ const ReportCard = ({ data }: Props) => {
 };
 
 export default ReportCard;
-
-ReportCard.propTypes = {
-  data: PropTypes.object,
-};

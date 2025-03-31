@@ -1,7 +1,6 @@
 'use client';
-import React, { createContext, ReactNode, useCallback, useContext, useState } from 'react';
+import React, { createContext, ReactNode, useContext, useState } from 'react';
 import defaultConfig from '@crema/constants/defaultConfig';
-import PropTypes from 'prop-types';
 
 export type LayoutData = {
   layoutType: string;
@@ -47,9 +46,9 @@ const LayoutContextProvider: React.FC<LayoutContextProviderProps> = ({ children 
   const [layoutType, updateLayoutType] = useState<string>(defaultConfig.layoutType);
   const [navStyle, setNavStyle] = useState<string>(defaultConfig.navStyle);
 
-  const updateNavStyle = useCallback((navStyle: string) => {
+  const updateNavStyle = (navStyle: string) => {
     setNavStyle(navStyle);
-  }, []);
+  };
 
   const [footerType, setFooterType] = useState<string>(defaultConfig.footerType);
   const [footer, setFooter] = useState<boolean>(defaultConfig.footer);
@@ -82,6 +81,4 @@ const LayoutContextProvider: React.FC<LayoutContextProviderProps> = ({ children 
 
 export default LayoutContextProvider;
 
-LayoutContextProvider.propTypes = {
-  children: PropTypes.node.isRequired,
-};
+

@@ -3,7 +3,6 @@ import AppCard from '@crema/components/AppCard';
 import { useIntl } from 'react-intl';
 import AppSelect from '@crema/components/AppSelect';
 import PatientsTable from './PatientsTable';
-import PropTypes from 'prop-types';
 import { RecentPatientType } from '@crema/types/models/dashboards/HealthCare';
 
 type Props = {
@@ -33,7 +32,3 @@ const RecentPatients = ({ recentPatients }: Props) => {
 };
 
 export default RecentPatients;
-
-RecentPatients.propTypes = {
-  recentPatients: PropTypes.array.isRequired,
-};

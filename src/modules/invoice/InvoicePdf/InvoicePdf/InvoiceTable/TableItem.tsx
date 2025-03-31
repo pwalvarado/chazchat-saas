@@ -1,7 +1,6 @@
 import React from 'react';
 import TableCell from '@mui/material/TableCell';
 import TableRow from '@mui/material/TableRow';
-import PropTypes from 'prop-types';
 import Box from '@mui/material/Box';
 import { styled } from '@mui/material/styles';
 import { formatCurrency } from '@crema/helpers/StringHelper';
@@ -73,6 +72,4 @@ const TableItem = ({ data, currencyData }: Props) => {
 
 export default TableItem;
 
-TableItem.propTypes = {
-  data: PropTypes.object.isRequired,
-};
+

@@ -1,4 +1,4 @@
-import React, { useMemo } from 'react';
+import React from 'react';
 import clsx from 'clsx';
 import VerticalCollapse from '../VerticalCollapse';
 import VerticalItem from '../VerticalItem';
@@ -17,7 +17,7 @@ type VerticalNavGroupProps = {
 const VerticalNavGroup: React.FC<VerticalNavGroupProps> = ({ item, level }) => {
   const { sidebarTextColor } = useSidebarContext();
   const { user } = useAuthUser();
-  const hasPermission = useMemo(() => checkPermission(item!.permittedRole, user?.role), [item, user?.role]);
+  const hasPermission = () => checkPermission(item!.permittedRole, user?.role);
 
   if (!hasPermission) {
     return null;

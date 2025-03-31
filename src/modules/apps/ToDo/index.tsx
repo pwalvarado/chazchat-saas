@@ -40,7 +40,7 @@ const ToDo = () => {
             show: params?.all?.length ? Number(params.all[params.all.length - 1]) > 0 : false,
           })}
         >
-          <TaskDetail show={params.all[params.all.length - 1]} />
+          <TaskDetail show={params.all![params.all!.length - 1]} />
         </Box>
       </AppsContainer>
     </TodoContextProvider>

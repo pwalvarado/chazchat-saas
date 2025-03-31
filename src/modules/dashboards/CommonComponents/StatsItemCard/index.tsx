@@ -3,7 +3,6 @@ import AppCard from '@crema/components/AppCard';
 import Box from '@mui/material/Box';
 import Avatar from '@mui/material/Avatar';
 import { Fonts } from '@crema/constants/AppEnums';
-import PropTypes from 'prop-types';
 import type { MetricStatsType } from '@crema/types/models/dashboards/Metrics';
 import { getAssetsUrl } from '@crema/helpers/UrlHelper';
 import Image from 'next/image';
@@ -94,7 +93,3 @@ const StatsItemCard = ({ stats }: Props) => {
 };
 
 export default StatsItemCard;
-
-StatsItemCard.propTypes = {
-  stats: PropTypes.object,
-};

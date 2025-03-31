@@ -4,7 +4,6 @@ import AppSelect from '@crema/components/AppSelect';
 import AppCard from '@crema/components/AppCard';
 import GradeGraph from './GradeGraph';
 import { useIntl } from 'react-intl';
-import PropTypes from 'prop-types';
 import { GradeType } from '@crema/types/models/dashboards/Academy';
 
 type Props = {
@@ -48,6 +47,3 @@ const AverageGrades = ({ grades }: Props) => {
 
 export default AverageGrades;
 
-AverageGrades.propTypes = {
-  grades: PropTypes.array,
-};

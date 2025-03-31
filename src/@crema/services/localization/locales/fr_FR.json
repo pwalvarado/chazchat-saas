@@ -751,11 +751,5 @@
   "sidebar.mui.lab.masonry": "Maçonnerie",
   "sidebar.mui.lab.timeline": "Chronologie",
   "sidebar.mui.lab.trapFocus": "Piège Focus",
-  "sidebar.mui.lab.treeView": "Vue arborescente",
-  "customizer.customiseSidebar": "Personnaliser le thème",
-  "customizer.customiseSidebarText": "Personnalisez votre thème avec ces options.",
-  "customizer.sidebarMenuStyle": "Style de menu",
-  "wall.groupCall": "Appel de groupe",
-  "wall.videoCall": "Appel vidéo",
-  "wall.likeTeam": "Comme l'équipe"
+  "sidebar.mui.lab.treeView": "Vue arborescente"
 }

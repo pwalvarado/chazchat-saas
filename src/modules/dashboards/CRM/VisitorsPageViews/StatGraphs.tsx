@@ -1,6 +1,5 @@
 import React from 'react';
 import { CartesianGrid, Line, LineChart, ResponsiveContainer, Tooltip, XAxis } from 'recharts';
-import PropTypes from 'prop-types';
 import { useTheme } from '@mui/material';
 import { VisitorPageViewType } from '@crema/types/models/dashboards/CRM';
 
@@ -38,7 +37,3 @@ const StatGraphs = ({ data = [] }: Props) => {
 };
 
 export default StatGraphs;
-
-StatGraphs.propTypes = {
-  data: PropTypes.array,
-};

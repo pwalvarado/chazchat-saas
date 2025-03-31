@@ -1,6 +1,5 @@
 import { Bar, BarChart, CartesianGrid, ResponsiveContainer, XAxis, YAxis } from 'recharts';
 import React from 'react';
-import PropTypes from 'prop-types';
 import Box from '@mui/material/Box';
 
 const MarketGraph = ({ marketGraphData = [] }) => {
@@ -25,7 +24,3 @@ const MarketGraph = ({ marketGraphData = [] }) => {
 };
 
 export default MarketGraph;
-
-MarketGraph.propTypes = {
-  marketGraphData: PropTypes.array,
-};

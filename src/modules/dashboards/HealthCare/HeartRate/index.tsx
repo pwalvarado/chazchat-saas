@@ -2,7 +2,6 @@ import React from 'react';
 import AppCard from '@crema/components/AppCard';
 import { alpha, Box } from '@mui/material';
 import ViewGraph from './ViewGraph';
-import PropTypes from 'prop-types';
 import { HeartCardType } from '@crema/types/models/dashboards/HealthCare';
 import { Fonts } from '@crema/constants/AppEnums';
 
@@ -70,7 +69,3 @@ const HeartRate = ({ data }: Props) => {
 };
 
 export default HeartRate;
-
-HeartRate.propTypes = {
-  data: PropTypes.object,
-};

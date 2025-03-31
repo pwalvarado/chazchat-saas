@@ -4,7 +4,6 @@ import AppCard from '@crema/components/AppCard';
 import AppList from '@crema/components/AppList';
 import DoctorCell from './DoctorCell';
 import AppScrollbar from '@crema/components/AppScrollbar';
-import PropTypes from 'prop-types';
 import { TopDoctorType } from '@crema/types/models/dashboards/HealthCare';
 
 type Props = {
@@ -27,7 +26,3 @@ const TopDoctors = ({ data }: Props) => {
 };
 
 export default TopDoctors;
-
-TopDoctors.propTypes = {
-  data: PropTypes.array.isRequired,
-};

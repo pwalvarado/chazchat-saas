@@ -1,6 +1,5 @@
 import React from 'react';
 import { Bar, BarChart, ResponsiveContainer, Tooltip, XAxis } from 'recharts';
-import PropTypes from 'prop-types';
 import { YourActivityType } from '@crema/types/models/dashboards/HealthCare';
 
 type Props = {
@@ -36,7 +35,3 @@ const ActivityGraph = ({ data }: Props) => {
 };
 
 export default ActivityGraph;
-
-ActivityGraph.propTypes = {
-  data: PropTypes.array.isRequired,
-};

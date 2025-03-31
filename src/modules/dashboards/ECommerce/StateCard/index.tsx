@@ -1,7 +1,6 @@
 import React from 'react';
 import AppCard from '@crema/components/AppCard';
 import { alpha, Box, Icon, Typography } from '@mui/material';
-import PropTypes from 'prop-types';
 import { FormattedNumber } from 'react-intl';
 
 import { styled } from '@mui/material/styles';
@@ -181,7 +180,3 @@ const StateCard = ({ data }: Props) => {
 };
 
 export default StateCard;
-
-StateCard.propTypes = {
-  data: PropTypes.object,
-};

@@ -1,5 +1,4 @@
 import React from 'react';
-import PropTypes from 'prop-types';
 import { NextSeo } from 'next-seo';
 
 const SITE_URL = process.env.NODE_ENV === 'development' ? 'http://localhost:3000' : 'https://cra.cremawork.com';
@@ -61,9 +60,3 @@ const AppPageMeta = ({ children, ...rest }: Props) => {
 };
 
 export default AppPageMeta;
-
-AppPageMeta.propTypes = {
-  children: PropTypes.node,
-  title: PropTypes.string,
-  description: PropTypes.string,
-};

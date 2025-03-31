@@ -1,5 +1,5 @@
 import React, { ReactNode } from 'react';
-import ListItem from '@mui/material/ListItem';
+import ListItemButton from '@mui/material/ListItemButton';
 import { Fonts } from '@crema/constants/AppEnums';
 import { alpha } from '@mui/material';
 
@@ -12,7 +12,7 @@ type VerticalCollapseItemProps = {
 
 const VerticalCollapseItem: React.FC<VerticalCollapseItemProps> = ({ children, sidebarTextColor, ...rest }) => {
   return (
-    <ListItem
+    <ListItemButton
       sx={{
         height: 40,
         my: 0.25,
@@ -58,7 +58,7 @@ const VerticalCollapseItem: React.FC<VerticalCollapseItemProps> = ({ children, s
       {...rest}
     >
       {children}
-    </ListItem>
+    </ListItemButton>
   );
 };
 

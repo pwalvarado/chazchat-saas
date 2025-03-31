@@ -1,6 +1,5 @@
 import React from 'react';
 import { Typography } from '@mui/material';
-import PropTypes from 'prop-types';
 import Box from '@mui/material/Box';
 import Button from '@mui/material/Button';
 import List from '@mui/material/List';
@@ -135,7 +134,3 @@ const PackageCard = ({ pricing }: Props) => {
 };
 
 export default PackageCard;
-
-PackageCard.propTypes = {
-  pricing: PropTypes.object,
-};

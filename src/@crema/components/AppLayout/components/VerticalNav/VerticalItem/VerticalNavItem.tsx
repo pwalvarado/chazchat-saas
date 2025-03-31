@@ -1,5 +1,5 @@
 import React, { ReactNode } from 'react';
-import ListItem from '@mui/material/ListItem';
+import ListItemButton from '@mui/material/ListItemButton';
 import { Fonts, MenuStyle } from '@crema/constants/AppEnums';
 import { useSidebarContext } from '@crema/context/AppContextProvider/SidebarContextProvider';
 import clsx from 'clsx';
@@ -20,7 +20,7 @@ const VerticalNavItem: React.FC<VerticalNavItemProps> = ({ children, item, class
 
   const pathname = usePathname();
   return (
-    <ListItem
+    <ListItemButton
       className={clsx('menu-vertical-item', {
         'rounded-menu': menuStyle === MenuStyle.ROUNDED,
         'rounded-menu-reverse': menuStyle === MenuStyle.ROUNDED_REVERSE,
@@ -159,7 +159,7 @@ const VerticalNavItem: React.FC<VerticalNavItemProps> = ({ children, item, class
       {...rest}
     >
       {children}
-    </ListItem>
+    </ListItemButton>
   );
 };
 

@@ -1,5 +1,4 @@
 import React from 'react';
-import PropsTypes from 'prop-types';
 import { Box } from '@mui/material';
 
 type Props = {
@@ -38,7 +37,3 @@ const InnovationImgWrapper = ({ children }: Props) => {
 };
 
 export default InnovationImgWrapper;
-
-InnovationImgWrapper.propTypes = {
-  children: PropsTypes.node,
-};

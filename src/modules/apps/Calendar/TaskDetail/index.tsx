@@ -11,7 +11,7 @@ import { TodoType } from '@crema/types/models/apps/Todo';
 const TaskDetail = () => {
   const params = useParams();
   const { all } = params;
-  const id = all.slice(-1)[0];
+  const id = all!.slice(-1)[0];
   const [{ apiData: selectedTask }, { setQueryParams, setData }] = useGetDataApi<TodoType>(
     '/calender/detail',
     undefined,

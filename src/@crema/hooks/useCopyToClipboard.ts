@@ -24,9 +24,9 @@ export const useCopyToClipboard = (text: string) => {
 
   const [copied, setCopied] = React.useState(false);
 
-  const copy = React.useCallback(() => {
+  const copy = () => {
     if (!copied) setCopied(copyToClipboard(text));
-  }, [text]);
+  };
   React.useEffect(() => () => setCopied(false), [text]);
 
   return [copied, copy];

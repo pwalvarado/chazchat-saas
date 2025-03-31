@@ -4,7 +4,6 @@ import AppSelect from '@crema/components/AppSelect';
 import { useIntl } from 'react-intl';
 import { Box, Typography } from '@mui/material';
 import InquiriesChart from './InquiriesChart';
-import PropTypes from 'prop-types';
 import { styled } from '@mui/material/styles';
 import AppList from '@crema/components/AppList';
 import type { TopInquiriesType } from '@crema/types/models/dashboards/Ecommerce';
@@ -99,9 +98,7 @@ const InquiriesCell = ({ inquiry }: InquiriesCellProps) => {
   );
 };
 
-InquiriesCell.propTypes = {
-  inquiry: PropTypes.object,
-};
+
 
 type TopInquiriesProps = {
   topInquiries: TopInquiriesType[];
@@ -147,7 +144,3 @@ const TopInquiries = ({ topInquiries }: TopInquiriesProps) => {
 };
 
 export default TopInquiries;
-
-TopInquiries.propTypes = {
-  topInquiries: PropTypes.array,
-};

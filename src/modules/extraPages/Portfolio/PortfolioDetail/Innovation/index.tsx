@@ -1,7 +1,6 @@
 import React from 'react';
 import { Box, Grid, Typography } from '@mui/material';
 import AppGridContainer from '@crema/components/AppGridContainer';
-import PropTypes from 'prop-types';
 import { Fonts } from '@crema/constants/AppEnums';
 import Button from '@mui/material/Button';
 import InnovationImgWrapper from './InnovationImgWrapper';
@@ -97,7 +96,3 @@ const Innovation = ({ innovation }: Props) => {
 };
 
 export default Innovation;
-
-Innovation.propTypes = {
-  innovation: PropTypes.object,
-};

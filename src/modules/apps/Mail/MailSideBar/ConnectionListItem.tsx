@@ -4,7 +4,6 @@ import Avatar from '@mui/material/Avatar';
 import ListItemText from '@mui/material/ListItemText';
 import ListItem from '@mui/material/ListItem';
 import { Box } from '@mui/material';
-import PropTypes from 'prop-types';
 import { Fonts } from '@crema/constants/AppEnums';
 
 import { styled } from '@mui/material/styles';
@@ -76,7 +75,3 @@ const ConnectionListItem = (props: Props) => {
 };
 
 export default ConnectionListItem;
-
-ConnectionListItem.propTypes = {
-  connection: PropTypes.object,
-};

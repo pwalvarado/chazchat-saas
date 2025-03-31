@@ -1,7 +1,6 @@
 import React from 'react';
 import AppCard from '@crema/components/AppCard';
 import { Box, Typography } from '@mui/material';
-import PropTypes from 'prop-types';
 import { Fonts } from '@crema/constants/AppEnums';
 import { DosesType } from '@crema/types/models/dashboards/HealthCare';
 import Image from 'next/image';
@@ -64,7 +63,3 @@ const HospitalStatics = ({ data }: Props) => {
 };
 
 export default HospitalStatics;
-
-HospitalStatics.propTypes = {
-  data: PropTypes.object,
-};

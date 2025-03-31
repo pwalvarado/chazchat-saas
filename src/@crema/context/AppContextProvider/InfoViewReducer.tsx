@@ -8,7 +8,7 @@ export const InFoViewActions = {
   CLEAR_INFOVIEW: 'CLEAR_INFOVIEW',
 } as const;
 
-export function contextReducer(state: InfoViewData, action: any) {
+export const contextReducer=(state: InfoViewData, action: any)=> {
   switch (action.type) {
     case InFoViewActions.FETCH_STARTS: {
       return {

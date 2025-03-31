@@ -1,5 +1,4 @@
 import React from 'react';
-import PropTypes from 'prop-types';
 import { Bar, BarChart, CartesianGrid, ResponsiveContainer, XAxis, YAxis } from 'recharts';
 import data from './data';
 import { useThemeContext } from '@crema/context/AppContextProvider/ThemeContextProvider';
@@ -17,13 +16,7 @@ const TriangleBar = (props: any) => {
   return <path d={getPath(x, y, width, height)} stroke="none" fill={fill} />;
 };
 
-TriangleBar.propTypes = {
-  fill: PropTypes.string,
-  x: PropTypes.number,
-  y: PropTypes.number,
-  width: PropTypes.number,
-  height: PropTypes.number,
-};
+
 const CustomShapeBarChart = () => {
   const { theme } = useThemeContext();
   return (

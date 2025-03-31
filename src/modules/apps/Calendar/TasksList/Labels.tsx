@@ -1,5 +1,4 @@
 import React from 'react';
-import PropTypes from 'prop-types';
 import LabelOutlinedIcon from '@mui/icons-material/LabelOutlined';
 import Box from '@mui/material/Box';
 import AppTooltip from '@crema/components/AppTooltip';
@@ -35,7 +34,3 @@ const Labels = ({ labels }: Props) => {
 };
 
 export default Labels;
-
-Labels.propTypes = {
-  labels: PropTypes.array.isRequired,
-};

@@ -3,7 +3,6 @@ import { useAuthUser } from '@crema/hooks/AuthHooks';
 import { Formik } from 'formik';
 import * as yup from 'yup';
 import PersonalInfoForm from './PersonalInfoForm';
-import PropTypes from 'prop-types';
 import { Box } from '@mui/material';
 
 const validationSchema = yup.object({
@@ -41,8 +40,3 @@ const PersonalInfo = () => {
 };
 
 export default PersonalInfo;
-
-PersonalInfo.propTypes = {
-  setFieldValue: PropTypes.func,
-  values: PropTypes.string,
-};

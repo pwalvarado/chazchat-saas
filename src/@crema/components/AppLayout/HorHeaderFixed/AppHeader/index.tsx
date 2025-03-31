@@ -144,9 +144,9 @@ const AppHeader = ({ toggleNavCollapsed, routesConfig }: Props) => {
               position: 'relative',
               display: { xs: 'none', sm: 'block' },
               '& .searchRoot': {
-                position: { xs: 'absolute', sm: 'relative' },
-                right: { xs: 0, sm: 'auto' },
-                top: { xs: 0, sm: 'auto' },
+                position: { xs: 'relative' },
+                right: { xs: 'auto' },
+                top: { xs: 'auto' },
               },
             }}
           >

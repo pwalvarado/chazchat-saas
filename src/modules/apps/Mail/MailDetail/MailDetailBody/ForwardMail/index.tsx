@@ -69,7 +69,7 @@ const config = {
       'X-CSRF-TOKEN': 'CSFR-Token',
       Authorization: 'Bearer <JSON Web Token>',
     },
-    process: function (resp: any) {
+    process: (resp: any)=> {
       return {
         files: resp.data,
       };

@@ -2,7 +2,6 @@ import AppCard from '@crema/components/AppCard';
 import AppList from '@crema/components/AppList';
 import React from 'react';
 import AppScrollbar from '@crema/components/AppScrollbar';
-import PropTypes from 'prop-types';
 import useIntl from 'react-intl/lib/src/components/useIntl';
 import { Typography } from '@mui/material';
 import Box from '@mui/material/Box';
@@ -54,10 +53,6 @@ const RevenueItem = ({ item }: RevenueItemProps) => {
   );
 };
 
-RevenueItem.propTypes = {
-  item: PropTypes.object,
-};
-
 type RevenueProps = {
   revenueData: RevenueItemType[];
 };
@@ -83,7 +78,3 @@ const Revenue = ({ revenueData }: RevenueProps) => {
 };
 
 export default Revenue;
-
-Revenue.propTypes = {
-  revenueData: PropTypes.array,
-};

@@ -4,7 +4,6 @@ import { useIntl } from 'react-intl';
 import AppSelect from '@crema/components/AppSelect';
 
 import OrderTable from './OrderTable';
-import PropTypes from 'prop-types';
 import { RecentOrderType } from '@crema/types/models/dashboards/Ecommerce';
 
 type Props = {
@@ -34,6 +33,3 @@ const RecentOrders = ({ recentOrders }: Props) => {
 };
 
 export default RecentOrders;
-RecentOrders.propTypes = {
-  recentOrders: PropTypes.array,
-};

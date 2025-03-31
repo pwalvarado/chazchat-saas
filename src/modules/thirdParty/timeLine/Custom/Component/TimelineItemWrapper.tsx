@@ -1,5 +1,4 @@
 import React from 'react';
-import PropTypes from 'prop-types';
 import { Box } from '@mui/material';
 
 type Props = {
@@ -52,6 +51,4 @@ const TimelineItemWrapper = ({ children }: Props) => {
 
 export default TimelineItemWrapper;
 
-TimelineItemWrapper.propTypes = {
-  children: PropTypes.node.isRequired,
-};
+

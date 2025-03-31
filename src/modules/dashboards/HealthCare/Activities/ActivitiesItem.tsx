@@ -1,6 +1,5 @@
 import React from 'react';
 import { Box, Typography } from '@mui/material';
-import PropTypes from 'prop-types';
 import type { ActivityType } from '@crema/types/models/dashboards/HealthCare';
 import { Fonts } from '@crema/constants/AppEnums';
 import Image from 'next/image';
@@ -53,7 +52,3 @@ const ActivitiesItem = ({ activities }: Props) => {
 };
 
 export default ActivitiesItem;
-
-ActivitiesItem.propTypes = {
-  activities: PropTypes.object.isRequired,
-};

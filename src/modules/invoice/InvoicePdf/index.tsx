@@ -19,7 +19,7 @@ const InvoicePdfPage = () => {
   const [{ apiData: selectedInv }] = useGetDataApi<InvoiceType>(
     '/invoice/detail',
     {} as InvoiceType,
-    { id: all[0] || 1 },
+    { id: all?.[0] || 1 },
     true,
   );
   return clientsList?.length > 0 && !isEmptyObject(invoiceSettings) && !isEmptyObject(selectedInv) ? (

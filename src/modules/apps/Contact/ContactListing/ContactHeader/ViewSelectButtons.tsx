@@ -4,7 +4,6 @@ import AppsIcon from '@mui/icons-material/Apps';
 import clsx from 'clsx';
 import ListIcon from '@mui/icons-material/List';
 import Box from '@mui/material/Box';
-import PropTypes from 'prop-types';
 
 import { styled } from '@mui/material/styles';
 import { alpha } from '@mui/material';
@@ -67,8 +66,3 @@ const ViewSelectButtons = ({ pageView, onChangePageView }: Props) => {
 };
 
 export default ViewSelectButtons;
-
-ViewSelectButtons.propTypes = {
-  pageView: PropTypes.string.isRequired,
-  onChangePageView: PropTypes.func,
-};

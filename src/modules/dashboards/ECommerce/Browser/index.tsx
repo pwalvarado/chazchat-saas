@@ -4,7 +4,6 @@ import { useIntl } from 'react-intl';
 import Box from '@mui/material/Box';
 import { Fonts } from '@crema/constants/AppEnums';
 import AppList from '@crema/components/AppList';
-import PropTypes from 'prop-types';
 import { BrowserDataType } from '@crema/types/models/dashboards/Ecommerce';
 import Image from 'next/image';
 
@@ -60,10 +59,6 @@ const BrowserCell = ({ item }: BrowserCellProps) => {
   );
 };
 
-BrowserCell.propTypes = {
-  item: PropTypes.object,
-};
-
 type BrowserProps = {
   browserData: BrowserDataType[];
 };
@@ -78,7 +73,3 @@ const Browser = ({ browserData }: BrowserProps) => {
 };
 
 export default Browser;
-
-Browser.propTypes = {
-  browserData: PropTypes.array,
-};

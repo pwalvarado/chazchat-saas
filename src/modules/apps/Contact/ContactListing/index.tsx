@@ -123,8 +123,8 @@ const ContactListing = () => {
     // const path = asPath.split('/');
 
     postDataApi<ContactType>('/contact/delete', infoViewActionsContext, {
-      type: all[0],
-      name: all[1],
+      type: all![0],
+      name: all![1],
       contactIds: toDeleteContacts,
       page,
     })

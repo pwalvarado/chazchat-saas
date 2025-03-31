@@ -2,7 +2,6 @@ import React from 'react';
 import Box from '@mui/material/Box';
 import VisibilityIcon from '@mui/icons-material/Visibility';
 import { Fonts } from '@crema/constants/AppEnums';
-import PropTypes from 'prop-types';
 import { RelatedCourseType } from '@crema/types/models/dashboards/Academy';
 import Image from 'next/image';
 
@@ -71,6 +70,4 @@ const CourseItem = ({ data }: Props) => {
 
 export default CourseItem;
 
-CourseItem.propTypes = {
-  data: PropTypes.object,
-};
+

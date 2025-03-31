@@ -1,6 +1,5 @@
 import React, { ReactNode } from 'react';
 import TableRow from '@mui/material/TableRow';
-import PropTypes from 'prop-types';
 
 import { styled } from '@mui/material/styles';
 import { Fonts } from '@crema/constants/AppEnums';
@@ -33,6 +32,3 @@ const TableHeader: React.FC<TableHeaderProps> = ({ children, ...rest }) => {
 };
 
 export default TableHeader;
-TableHeader.propTypes = {
-  children: PropTypes.node,
-};

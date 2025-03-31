@@ -10,7 +10,7 @@ import { useLayoutActionsContext, useLayoutContext } from '@crema/context/AppCon
 import 'slick-carousel/slick/slick.css';
 import 'slick-carousel/slick/slick-theme.css';
 
-export default function RootLayout({ children }: any) {
+const RootLayout=({ children }: any)=> {
   const { navStyle } = useLayoutContext();
   const AppLayout = Layouts[navStyle];
 
@@ -41,3 +41,4 @@ export default function RootLayout({ children }: any) {
 
   return <AppLayout routesConfig={routesConfig}>{children}</AppLayout>;
 }
+export default RootLayout

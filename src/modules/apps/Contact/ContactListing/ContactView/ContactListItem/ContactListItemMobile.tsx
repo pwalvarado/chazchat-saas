@@ -1,7 +1,6 @@
 import React from 'react';
 import Avatar from '@mui/material/Avatar';
 import Box from '@mui/material/Box';
-import PropTypes from 'prop-types';
 import clsx from 'clsx';
 import AppsStarredIcon from '@crema/components/AppsStarredIcon';
 import { Fonts } from '@crema/constants/AppEnums';
@@ -158,11 +157,3 @@ const ContactListItemMobile = ({
 };
 
 export default ContactListItemMobile;
-
-ContactListItemMobile.propTypes = {
-  contact: PropTypes.object.isRequired,
-  checkedContacts: PropTypes.array,
-  onChangeStarred: PropTypes.func,
-  labelList: PropTypes.array,
-  onViewContactDetail: PropTypes.func,
-};

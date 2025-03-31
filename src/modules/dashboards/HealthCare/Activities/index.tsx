@@ -1,7 +1,6 @@
 import React from 'react';
 import { useIntl } from 'react-intl';
 import ActivitiesItem from './ActivitiesItem';
-import PropTypes from 'prop-types';
 import Grid from '@mui/material/Grid';
 import AppGridContainer from '@crema/components/AppGridContainer';
 import AppCard from '@crema/components/AppCard';
@@ -27,7 +26,3 @@ const Activities = ({ activities }: Props) => {
 };
 
 export default Activities;
-
-Activities.propTypes = {
-  activities: PropTypes.array.isRequired,
-};

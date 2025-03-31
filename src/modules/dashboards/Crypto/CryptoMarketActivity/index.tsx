@@ -2,7 +2,6 @@ import React from 'react';
 import MarketGraph from './MarketGraph';
 import IntlMessages from '@crema/helpers/IntlMessages';
 import { Box } from '@mui/material';
-import PropTypes from 'prop-types';
 import { indigo, red, teal } from '@mui/material/colors';
 import { Fonts } from '@crema/constants/AppEnums';
 import AppCard from '@crema/components/AppCard';
@@ -185,7 +184,3 @@ const CryptoMarketActivity = (props: any) => {
 };
 
 export default CryptoMarketActivity;
-
-CryptoMarketActivity.propTypes = {
-  marketGraphData: PropTypes.array,
-};

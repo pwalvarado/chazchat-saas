@@ -4,7 +4,6 @@ import { useIntl } from 'react-intl';
 import AppScrollbar from '@crema/components/AppScrollbar';
 import AppList from '@crema/components/AppList';
 import NotificationCell from './NotificationCell';
-import PropTypes from 'prop-types';
 import { NotificationType } from '@crema/types/models/dashboards/HealthCare';
 
 type Props = {
@@ -31,6 +30,3 @@ const Notifications = ({ data }: Props) => {
 
 export default Notifications;
 
-Notifications.propTypes = {
-  data: PropTypes.array.isRequired,
-};

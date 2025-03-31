@@ -4,7 +4,6 @@ import { useIntl } from 'react-intl';
 import CustomerItem from './CustomerItem';
 import AppList from '@crema/components/AppList';
 import AppScrollbar from '@crema/components/AppScrollbar';
-import PropTypes from 'prop-types';
 import { NewCustomersType } from '@crema/types/models/dashboards/Ecommerce';
 
 type Props = {
@@ -23,7 +22,3 @@ const NewCustomers = (props: Props) => {
 };
 
 export default NewCustomers;
-
-NewCustomers.propTypes = {
-  newCustomers: PropTypes.array,
-};

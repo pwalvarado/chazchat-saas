@@ -751,11 +751,5 @@
   "sidebar.mui.lab.masonry": "الماسونية",
   "sidebar.mui.lab.timeline": "الجدول الزمني",
   "sidebar.mui.lab.trapFocus": "التركيز فخ",
-  "sidebar.mui.lab.treeView": "عرض الشجرة",
-  "customizer.customiseSidebar": "تخصيص الموضوع",
-  "customizer.customiseSidebarText": "تخصيص الموضوع الخاص بك مع هذه الخيارات.",
-  "customizer.sidebarMenuStyle": "نمط القائمة",
-  "wall.groupCall": "مكالمة جماعية",
-  "wall.videoCall": "مكالمة فيديو",
-  "wall.likeTeam": "مثل الفريق"
+  "sidebar.mui.lab.treeView": "عرض الشجرة"
 }

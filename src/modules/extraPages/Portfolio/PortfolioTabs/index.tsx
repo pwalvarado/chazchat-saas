@@ -17,7 +17,7 @@ import {
 } from '@crema/types/models/extrapages/Portfolio';
 import { ThemeStyleRadius } from '@crema/constants/AppEnums';
 
-function a11yProps(index: number) {
+const a11yProps=(index: number)=> {
   return {
     id: `simple-tab-${index}`,
     'aria-controls': `simple-tabpanel-${index}`,

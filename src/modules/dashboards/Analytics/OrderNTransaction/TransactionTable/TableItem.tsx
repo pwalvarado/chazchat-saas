@@ -1,7 +1,6 @@
 import React from 'react';
 import TableCell from '@mui/material/TableCell';
 import TableRow from '@mui/material/TableRow';
-import PropTypes from 'prop-types';
 import Box from '@mui/material/Box';
 import MoreHorizIcon from '@mui/icons-material/MoreHoriz';
 import { TransactionDaumType } from '@crema/types/models/dashboards/Analytics';
@@ -96,6 +95,4 @@ const TableItem = ({ data }: Props) => {
 
 export default TableItem;
 
-TableItem.propTypes = {
-  data: PropTypes.object.isRequired,
-};
+

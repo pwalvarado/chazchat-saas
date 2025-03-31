@@ -5,7 +5,6 @@ import StatGraphs from './StatGraphs';
 import IntlMessages from '@crema/helpers/IntlMessages';
 import { useIntl } from 'react-intl';
 import Box from '@mui/material/Box';
-import PropTypes from 'prop-types';
 import { Fonts } from '@crema/constants/AppEnums';
 import AppSelect from '@crema/components/AppSelect';
 
@@ -172,9 +171,3 @@ const GraphTabs: React.FC<GraphTabsProps> = (props) => {
 };
 
 export default GraphTabs;
-
-GraphTabs.propTypes = {
-  clientsData: PropTypes.array,
-  incomeData: PropTypes.array,
-  projectData: PropTypes.array,
-};

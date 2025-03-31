@@ -4,7 +4,6 @@ import AppList from '@crema/components/AppList';
 import AppScrollbar from '@crema/components/AppScrollbar';
 
 import BestSellersCell from './BestSellersCell';
-import PropTypes from 'prop-types';
 import { useIntl } from 'react-intl';
 import type { BestSellerType } from '@crema/types/models/dashboards/Ecommerce';
 
@@ -32,7 +31,3 @@ const WeeklyBestSellers = ({ data }: Props) => {
 };
 
 export default WeeklyBestSellers;
-
-WeeklyBestSellers.propTypes = {
-  data: PropTypes.array,
-};

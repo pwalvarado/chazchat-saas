@@ -1,5 +1,4 @@
 import React from 'react';
-import PropTypes from 'prop-types';
 import { alpha, Card } from '@mui/material';
 
 type Props = {
@@ -60,7 +59,3 @@ const CardWrapper = ({ children, ...rest }: Props) => {
 };
 
 export default CardWrapper;
-
-CardWrapper.propTypes = {
-  children: PropTypes.node,
-};

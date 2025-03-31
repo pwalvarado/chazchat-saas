@@ -1,6 +1,5 @@
 import React from 'react';
 import { Typography } from '@mui/material';
-import PropTypes from 'prop-types';
 import Box from '@mui/material/Box';
 import { Fonts } from '@crema/constants/AppEnums';
 import Card from '@mui/material/Card';
@@ -61,7 +60,3 @@ const PackageCard = ({ pricing }: Props) => {
 };
 
 export default PackageCard;
-
-PackageCard.propTypes = {
-  pricing: PropTypes.object,
-};

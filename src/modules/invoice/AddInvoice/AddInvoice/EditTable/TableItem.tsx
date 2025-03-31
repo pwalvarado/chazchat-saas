@@ -1,7 +1,6 @@
 import React from 'react';
 import TableCell from '@mui/material/TableCell';
 import TableRow from '@mui/material/TableRow';
-import PropTypes from 'prop-types';
 import Box from '@mui/material/Box';
 import { styled } from '@mui/material/styles';
 import { MenuItem, Select, TextField } from '@mui/material';
@@ -194,7 +193,3 @@ const TableItem = ({ data, index, currencyData, onChangeLineItems, onDeleteLineI
 };
 
 export default TableItem;
-
-TableItem.propTypes = {
-  data: PropTypes.object.isRequired,
-};

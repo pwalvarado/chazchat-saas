@@ -1,7 +1,6 @@
 import React from 'react';
 import { Box } from '@mui/material';
 import ArrowUpwardIcon from '@mui/icons-material/ArrowUpward';
-import PropTypes from 'prop-types';
 import Graph from './Graph';
 import AppCard from '@crema/components/AppCard';
 import { Fonts } from '@crema/constants/AppEnums';
@@ -78,7 +77,3 @@ const AppointmentCard = ({ data }: Props) => {
 };
 
 export default AppointmentCard;
-
-AppointmentCard.propTypes = {
-  data: PropTypes.object,
-};

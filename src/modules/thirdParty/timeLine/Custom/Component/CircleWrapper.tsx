@@ -1,5 +1,4 @@
 import React from 'react';
-import PropTypes from 'prop-types';
 import { Box } from '@mui/material';
 
 type Props = {
@@ -33,6 +32,4 @@ const CircleWrapper = ({ children }: Props) => {
 
 export default CircleWrapper;
 
-CircleWrapper.propTypes = {
-  children: PropTypes.node.isRequired,
-};
+

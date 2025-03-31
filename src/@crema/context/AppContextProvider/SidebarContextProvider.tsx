@@ -1,6 +1,5 @@
 'use client';
-import React, { createContext, ReactNode, useCallback, useContext, useState } from 'react';
-import PropTypes from 'prop-types';
+import React, { createContext, ReactNode, useContext, useState } from 'react';
 import defaultConfig, { SidebarData } from '@crema/constants/defaultConfig';
 
 export interface SidebarContextData {
@@ -52,13 +51,13 @@ const SidebarContextProvider: React.FC<SidebarContextProviderProps> = ({ childre
   const [isSidebarBgImage, updateImage] = useState<boolean>(defaultConfig.sidebar.isSidebarBgImage);
   const [sidebarBgImage, setSidebarImage] = useState<string | number>(defaultConfig.sidebar.sidebarBgImage);
 
-  const setSidebarBgImage = useCallback((isSidebarBgImage: boolean) => {
+  const setSidebarBgImage = (isSidebarBgImage: boolean) => {
     updateImage(isSidebarBgImage);
-  }, []);
+  };
 
-  const updateSidebarBgImage = useCallback((sidebarBgImage: string | number) => {
+  const updateSidebarBgImage = (sidebarBgImage: string | number) => {
     setSidebarImage(sidebarBgImage);
-  }, []);
+  };
 
   return (
     <SidebarContext.Provider
@@ -85,7 +84,3 @@ const SidebarContextProvider: React.FC<SidebarContextProviderProps> = ({ childre
 };
 
 export default SidebarContextProvider;
-
-SidebarContextProvider.propTypes = {
-  children: PropTypes.node.isRequired,
-};

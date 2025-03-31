@@ -1,7 +1,8 @@
-export default function Home() {
+const Home=()=> {
   return (
     <main className="{styles.main}">
       <div className="{styles.description}">Home page</div>
     </main>
   );
 }
+export default Home;

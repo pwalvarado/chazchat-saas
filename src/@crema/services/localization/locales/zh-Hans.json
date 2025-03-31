@@ -751,11 +751,5 @@
   "sidebar.mui.lab.masonry": "石工",
   "sidebar.mui.lab.timeline": "时间线",
   "sidebar.mui.lab.trapFocus": "陷阱焦点",
-  "sidebar.mui.lab.treeView": "树视图",
-  "customizer.customiseSidebar": "喜欢团队",
-  "customizer.customiseSidebarText": "使用这些选项自定义您的主题。",
-  "customizer.sidebarMenuStyle": "菜单样式",
-  "wall.groupCall": "群呼",
-  "wall.videoCall": "视频电话",
-  "wall.likeTeam": "喜欢团队"
+  "sidebar.mui.lab.treeView": "树视图"
 }

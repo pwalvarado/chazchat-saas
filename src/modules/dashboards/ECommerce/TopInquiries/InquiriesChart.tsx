@@ -1,6 +1,5 @@
 import React from 'react';
 import { Cell, Pie, PieChart, ResponsiveContainer, Tooltip } from 'recharts';
-import PropTypes from 'prop-types';
 import type { TopInquiriesType } from '@crema/types/models/dashboards/Ecommerce';
 
 type Props = {
@@ -30,7 +29,3 @@ const InquiriesChart = ({ data }: Props) => {
 };
 
 export default InquiriesChart;
-
-InquiriesChart.propTypes = {
-  data: PropTypes.array,
-};

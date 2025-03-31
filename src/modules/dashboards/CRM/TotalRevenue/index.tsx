@@ -2,7 +2,6 @@ import React from 'react';
 import RevenueGraph from './RevenueGraph';
 import IntlMessages from '@crema/helpers/IntlMessages';
 import { alpha, Box } from '@mui/material';
-import PropTypes from 'prop-types';
 import { Fonts } from '@crema/constants/AppEnums';
 import AppCard from '@crema/components/AppCard';
 
@@ -151,7 +150,3 @@ const TotalRevenue = ({
 };
 
 export default TotalRevenue;
-
-TotalRevenue.propTypes = {
-  revenueData: PropTypes.object,
-};

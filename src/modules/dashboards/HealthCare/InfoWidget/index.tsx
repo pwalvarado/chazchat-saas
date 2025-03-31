@@ -1,7 +1,6 @@
 import React from 'react';
 import AppCard from '@crema/components/AppCard';
 import { Box } from '@mui/material';
-import PropTypes from 'prop-types';
 import type { BloodCardType } from '@crema/types/models/dashboards/HealthCare';
 import { Fonts } from '@crema/constants/AppEnums';
 import Image from 'next/image';
@@ -60,7 +59,3 @@ const InfoWidget = ({ data }: Props) => {
 };
 
 export default InfoWidget;
-
-InfoWidget.propTypes = {
-  data: PropTypes.object,
-};

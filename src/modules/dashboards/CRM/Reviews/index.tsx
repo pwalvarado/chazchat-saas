@@ -2,7 +2,6 @@ import React from 'react';
 import ReviewsGraph from './ReviewsGraph';
 import IntlMessages from '@crema/helpers/IntlMessages';
 import Box from '@mui/material/Box';
-import PropTypes from 'prop-types';
 import { green, teal } from '@mui/material/colors';
 import { Fonts } from '@crema/constants/AppEnums';
 import AppCard from '@crema/components/AppCard';
@@ -59,7 +58,3 @@ const Reviews = ({ reviewGraphData = [] }) => {
 };
 
 export default Reviews;
-
-Reviews.propTypes = {
-  reviewGraphData: PropTypes.array,
-};

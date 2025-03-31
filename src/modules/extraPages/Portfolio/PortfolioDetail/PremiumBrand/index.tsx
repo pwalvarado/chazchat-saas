@@ -1,6 +1,5 @@
 import React from 'react';
 import { Box, Typography } from '@mui/material';
-import PropTypes from 'prop-types';
 import PremiumBrandWrapper from './PremiumBrandWrapper';
 import { Fonts } from '@crema/constants/AppEnums';
 import type { PremiumBrandType } from '@crema/types/models/extrapages/Portfolio';
@@ -51,7 +50,3 @@ const PremiumBrand = ({ premiumBrand }: Props) => {
 };
 
 export default PremiumBrand;
-
-PremiumBrand.propTypes = {
-  premiumBrand: PropTypes.object,
-};

@@ -1,7 +1,7 @@
 import React, { CSSProperties, ReactNode } from 'react';
-import { useBottomScrollListener } from 'react-bottom-scroll-listener';
 import { useTheme } from '@mui/material';
 import AppAnimateGroup from '../AppAnimateGroup';
+import useBottomScrollListener from '@crema/hooks/useBottomScrollListener';
 
 type ListViewProps = {
   border?: boolean;

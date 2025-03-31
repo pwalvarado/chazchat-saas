@@ -1,7 +1,6 @@
 'use client';
-import React, { createContext, ReactNode, useCallback, useContext, useEffect, useState } from 'react';
+import React, { createContext, ReactNode, useContext, useEffect, useState } from 'react';
 import defaultConfig, { defaultTheme } from '@crema/constants/defaultConfig';
-import PropTypes from 'prop-types';
 import { LayoutDirection } from '@crema/constants/AppEnums';
 
 export interface ThemeData {
@@ -41,9 +40,9 @@ const ThemeContextProvider: React.FC<ThemeContextProviderProps> = ({ children })
   const [themeMode, updateThemeMode] = useState<string>(defaultConfig.themeMode);
   const [themeStyle, updateThemeStyle] = useState<string>(defaultConfig.themeStyle);
 
-  const updateTheme = useCallback((theme: any) => {
+  const updateTheme = (theme: any) => {
     setTheme(theme);
-  }, []);
+  };
 
   useEffect(() => {
     if (theme.direction === LayoutDirection.RTL) {
@@ -75,7 +74,3 @@ const ThemeContextProvider: React.FC<ThemeContextProviderProps> = ({ children })
 };
 
 export default ThemeContextProvider;
-
-ThemeContextProvider.propTypes = {
-  children: PropTypes.node.isRequired,
-};

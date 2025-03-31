@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import AppCard from '@crema/components/AppCard';
 import RecentContact from './RecentContact';
-import PropTypes from 'prop-types';
 import Box from '@mui/material/Box';
 import { SelectChangeEvent, Typography } from '@mui/material';
 import AppScrollbar from '@crema/components/AppScrollbar';

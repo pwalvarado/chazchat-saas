@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Collapse, Icon, IconButton, ListItemText } from '@mui/material';
 import { usePathname } from 'next/navigation';
 import clsx from 'clsx';
@@ -58,10 +58,8 @@ const VerticalCollapse: React.FC<VerticalCollapseProps> = ({ item, level }) => {
   };
 
   const { user } = useAuthUser();
-  const hasPermission = useMemo(
-    () => checkPermission(item.permittedRole, user?.role),
-    [item.permittedRole, user?.role],
-  );
+  const hasPermission =
+    () => checkPermission(item.permittedRole, user?.role);
 
   if (!hasPermission) {
     return null;
@@ -116,4 +114,4 @@ const VerticalCollapse: React.FC<VerticalCollapseProps> = ({ item, level }) => {
   );
 };
 
-export default React.memo(VerticalCollapse);
+export default VerticalCollapse;

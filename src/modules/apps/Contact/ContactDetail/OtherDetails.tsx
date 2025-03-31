@@ -3,7 +3,6 @@ import Box from '@mui/material/Box';
 import IntlMessages from '@crema/helpers/IntlMessages';
 import BusinessIcon from '@mui/icons-material/Business';
 import HomeOutlinedIcon from '@mui/icons-material/HomeOutlined';
-import PropTypes from 'prop-types';
 import { Fonts } from '@crema/constants/AppEnums';
 import { FiFacebook, FiTwitter } from 'react-icons/fi';
 import { ContactObjType } from '@crema/types/models/apps/Contact';
@@ -126,7 +125,3 @@ const OtherDetails = (props: Props) => {
 };
 
 export default OtherDetails;
-
-OtherDetails.propTypes = {
-  contact: PropTypes.object.isRequired,
-};

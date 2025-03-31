@@ -17,11 +17,11 @@ const BlogEditPage = () => {
         blogSidebar: BlogSidebarType;
       }
     | undefined
-  >('/blogs/detail', undefined, { id: all[0] }, false);
+  >('/blogs/detail', undefined, { id: all![0] }, false);
 
   useEffect(() => {
-    if (all[0]) setQueryParams({ id: all[0] });
-  }, [all[0]]);
+    if (all && all[0]) setQueryParams({ id: all[0] });
+  }, [all![0]]);
 
   return loading ? (
     <AppLoader />

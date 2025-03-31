@@ -1,7 +1,6 @@
 import React from 'react';
 import TableCell from '@mui/material/TableCell';
 import TableRow from '@mui/material/TableRow';
-import PropTypes from 'prop-types';
 import IconButton from '@mui/material/IconButton';
 import { Typography } from '@mui/material';
 import { BiArchiveIn } from 'react-icons/bi';
@@ -111,7 +110,3 @@ const TableItem = ({ data }: Props) => {
 };
 
 export default TableItem;
-
-TableItem.propTypes = {
-  data: PropTypes.object.isRequired,
-};

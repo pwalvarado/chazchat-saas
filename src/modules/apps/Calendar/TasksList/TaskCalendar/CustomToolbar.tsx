@@ -40,7 +40,7 @@ const CustomToolbar = (props: Props) => {
   const [viewState, setViewState] = useState('month');
   const { messages } = useIntl();
 
-  function addMonths(date: Date, months: number) {
+  const addMonths=(date: Date, months: number)=> {
     const d = date.getDate();
     date.setMonth(date.getMonth() + months);
     if (date.getDate() !== d) {
@@ -49,12 +49,12 @@ const CustomToolbar = (props: Props) => {
     return date;
   }
 
-  function addWeeks(date: Date, weeks: number) {
+  const addWeeks=(date: Date, weeks: number)=> {
     date.setDate(date.getDate() + 7 * weeks);
     return date;
   }
 
-  function addDays(date: Date, days: number) {
+  const addDays=(date: Date, days: number)=> {
     date.setDate(date.getDate() + days);
     return date;
   }

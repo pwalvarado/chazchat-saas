@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import BlogCommentForm from './BlogCommentForm';
 import BlogCommentList from './BlogCommentList';
-import PropTypes from 'prop-types';
 import { Box, Typography } from '@mui/material';
 import { Formik } from 'formik';
 import * as yup from 'yup';
@@ -82,7 +81,3 @@ const BlogComment = ({ comment }: Props) => {
 };
 
 export default BlogComment;
-
-BlogComment.propTypes = {
-  comment: PropTypes.array,
-};

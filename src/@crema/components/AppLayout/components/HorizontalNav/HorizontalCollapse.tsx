@@ -1,16 +1,15 @@
-import React, { useState } from 'react';
-import { Grow, Icon, IconButton, ListItem, ListItemText, Paper } from '@mui/material';
+import React, { useRef, useState } from 'react';
+import { Grow, Icon, IconButton, ListItemButton, ListItemText, Paper } from '@mui/material';
 import { usePathname } from 'next/navigation';
 import clsx from 'clsx';
 import List from '@mui/material/List';
 import Box from '@mui/material/Box';
-import { Manager, Popper, Reference } from 'react-popper';
+import { Manager, Popper} from 'react-popper';
 import HorizontalItem from './HorizontalItem';
 import HorizontalGroup from './HorizontalGroup';
 import IntlMessages from '@crema/helpers/IntlMessages';
 import { useThemeContext } from '@crema/context/AppContextProvider/ThemeContextProvider';
 import { RouterConfigData } from '@crema/types/models/Apps';
-import ClientOnlyPortal from './ClientPortal';
 import { useSidebarContext } from '@crema/context/AppContextProvider/SidebarContextProvider';
 
 type HorizontalCollapseProps = {
@@ -24,14 +23,7 @@ const HorizontalCollapse: React.FC<HorizontalCollapseProps> = (props) => {
   const { theme } = useThemeContext();
   const { item, nestedLevel, dense } = props;
   const pathname = usePathname();
-  const active = isUrlInChildren(item, pathname);
-  const { sidebarMenuSelectedBgColor, sidebarMenuSelectedTextColor } = useSidebarContext();
-
-  const handleToggle = (open: boolean) => {
-    setOpened(open);
-  };
-
-  function isUrlInChildren(parent: RouterConfigData, url: string) {
+  const isUrlInChildren = (parent: RouterConfigData, url: string) =>{
     if (!parent.children) {
       return false;
     }
@@ -50,6 +42,15 @@ const HorizontalCollapse: React.FC<HorizontalCollapseProps> = (props) => {
 
     return false;
   }
+  const active = isUrlInChildren(item, pathname);
+  const { sidebarMenuSelectedBgColor, sidebarMenuSelectedTextColor } = useSidebarContext();
+  const itemRef = useRef(null);
+
+  const handleToggle = (open: boolean) => {
+    setOpened(open);
+  };
+
+
 
   return (
     <List
@@ -62,79 +63,74 @@ const HorizontalCollapse: React.FC<HorizontalCollapseProps> = (props) => {
       className="navbarNavSubmenu"
     >
       <Manager>
-        <Reference>
-          {({ ref }) => (
-            <ListItem
-              ref={ref}
-              sx={{
-                color: theme.palette.text.primary,
-                padding: '0px 12px',
-                '&.active, &.active:hover, &.active:focus': {
-                  backgroundColor: sidebarMenuSelectedBgColor + '!important',
-                  color: sidebarMenuSelectedTextColor + '!important',
+        <ListItemButton
+          ref={itemRef}
+          sx={{
+            color: theme.palette.text.primary,
+            padding: '0px 12px',
+            '&.active, &.active:hover, &.active:focus': {
+              backgroundColor: sidebarMenuSelectedBgColor + '!important',
+              color: sidebarMenuSelectedTextColor + '!important',
+            },
+            '&.open': {
+              backgroundColor: 'rgba(0,0,0,.08)',
+            },
+            '&.dense': {
+              padding: '0px 12px',
+              '& .list-item-text': {
+                padding: '0 0 0 8px',
+              },
+            },
+          }}
+          className={clsx('navItemSubmenu', opened && 'open', dense && 'dense', active && 'active')}
+          onMouseEnter={() => handleToggle(true)}
+          onMouseLeave={() => handleToggle(false)}
+        >
+          {item.icon && (
+            <Icon
+              sx={[
+                {
+                  mr: 3.5,
+                  fontSize: { xs: 16, xl: 18 },
                 },
-                '&.open': {
-                  backgroundColor: 'rgba(0,0,0,.08)',
-                },
-                '&.dense': {
-                  padding: '0px 12px',
-                  '& .list-item-text': {
-                    padding: '0 0 0 8px',
-                  },
-                },
-              }}
-              className={clsx('navItemSubmenu', opened && 'open', dense && 'dense', active && 'active')}
-              onMouseEnter={() => handleToggle(true)}
-              onMouseLeave={() => handleToggle(false)}
-            >
-              {item.icon && (
-                <Icon
-                  sx={[
-                    {
-                      mr: 3.5,
-                      fontSize: { xs: 16, xl: 18 },
+                active
+                  ? {
+                      color: sidebarMenuSelectedTextColor,
+                    }
+                  : {
+                      color: 'action',
                     },
-                    active
-                      ? {
-                          color: sidebarMenuSelectedTextColor,
-                        }
-                      : {
-                          color: 'action',
-                        },
-                  ]}
-                >
-                  {item.icon}
-                </Icon>
-              )}
-              <ListItemText className="navLinkTextSubmenu" primary={<IntlMessages id={item.messageId} />} />
-              <Box
-                sx={{
-                  p: 0,
-                }}
-              >
-                <IconButton disableRipple>
-                  <Icon
-                    sx={[
-                      active
-                        ? {
-                            color: sidebarMenuSelectedTextColor,
-                          }
-                        : {
-                            color: 'action',
-                          },
-                    ]}
-                  >
-                    {theme.direction === 'ltr' ? 'chevron_right' : 'chevron_left'}
-                  </Icon>
-                </IconButton>
-              </Box>
-            </ListItem>
+              ]}
+            >
+              {item.icon}
+            </Icon>
           )}
-        </Reference>
-        {/*<ClientOnlyPortal selector='#root'>*/}
-        <Popper placement="right">
-          {({ ref, style, placement }) =>
-            opened && (
+          <ListItemText className="navLinkTextSubmenu" primary={<IntlMessages id={item.messageId} />} />
+          <Box
+            sx={{
+              p: 0,
+            }}
+          >
+            <IconButton disableRipple>
+              <Icon
+                sx={[
+                  active
+                    ? {
+                        color: sidebarMenuSelectedTextColor,
+                      }
+                    : {
+                        color: 'action',
+                      },
+                ]}
+              >
+                {theme.direction === 'ltr' ? 'chevron_right' : 'chevron_left'}
+              </Icon>
+            </IconButton>
+          </Box>
+        </ListItemButton>
+        {opened && (
+          <Popper referenceElement={itemRef.current!} placement="right">
+            {({ ref, style, placement }) => (
               <Box
                 ref={ref}
                 sx={{
@@ -174,10 +170,9 @@ const HorizontalCollapse: React.FC<HorizontalCollapseProps> = (props) => {
                   </Paper>
                 </Grow>
               </Box>
-            )
-          }
-        </Popper>
-        {/*</ClientOnlyPortal>*/}
+            )}
+          </Popper>
+        )}
       </Manager>
     </List>
   );

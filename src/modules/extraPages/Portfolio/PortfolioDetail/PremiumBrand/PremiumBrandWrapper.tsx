@@ -1,5 +1,4 @@
 import React from 'react';
-import PropsTypes from 'prop-types';
 import { alpha, Box } from '@mui/material';
 
 type Props = {
@@ -39,7 +38,3 @@ const PremiumBrandWrapper = ({ children }: Props) => {
 };
 
 export default PremiumBrandWrapper;
-
-PremiumBrandWrapper.propTypes = {
-  children: PropsTypes.node,
-};

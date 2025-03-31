@@ -46,15 +46,16 @@ const renderRow = (data: any, index: number) => {
   }
 };
 
-const Transition = React.forwardRef(function Transition(
+const Transition = React.forwardRef((
   props: TransitionProps & {
     children: React.ReactElement<any, any>;
   },
   // eslint-disable-next-line no-undef
   ref: React.Ref<unknown>,
-) {
+) =>{
   return <Zoom in ref={ref} {...props} />;
 });
+Transition.displayName = 'Transition';
 
 type AppMediaViewerProps = {
   index: number;

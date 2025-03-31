@@ -3,7 +3,6 @@ import InputLabel from '@mui/material/InputLabel';
 import IntlMessages from '@crema/helpers/IntlMessages';
 import Select from '@mui/material/Select';
 import FormControl from '@mui/material/FormControl';
-import PropTypes from 'prop-types';
 import CurrencyCell from './CurrencyCell';
 import { CoinListType } from '@crema/types/models/dashboards/Crypto';
 import { SelectChangeEvent } from '@mui/material';

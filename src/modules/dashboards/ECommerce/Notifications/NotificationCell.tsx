@@ -2,7 +2,6 @@ import React from 'react';
 import Box from '@mui/material/Box';
 import ListItemAvatar from '@mui/material/ListItemAvatar';
 import Avatar from '@mui/material/Avatar';
-import PropTypes from 'prop-types';
 import ListItem from '@mui/material/ListItem';
 import ListItemText from '@mui/material/ListItemText';
 import { Fonts } from '@crema/constants/AppEnums';
@@ -80,7 +79,3 @@ const NotificationCell = ({ item }: Props) => {
 };
 
 export default NotificationCell;
-
-NotificationCell.propTypes = {
-  item: PropTypes.object.isRequired,
-};

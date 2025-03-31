@@ -1,6 +1,5 @@
 import React from 'react';
 import Box from '@mui/material/Box';
-import PropTypes from 'prop-types';
 import { NotificationType } from '@crema/types/models/dashboards/HealthCare';
 import { Fonts } from '@crema/constants/AppEnums';
 
@@ -52,7 +51,3 @@ const NotificationCell = ({ notification }: Props) => {
 };
 
 export default NotificationCell;
-
-NotificationCell.propTypes = {
-  notification: PropTypes.object.isRequired,
-};

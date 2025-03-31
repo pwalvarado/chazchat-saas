@@ -750,11 +750,5 @@
   "sidebar.mui.lab.masonry": "Albañilería",
   "sidebar.mui.lab.timeline": "Línea de tiempo",
   "sidebar.mui.lab.trapFocus": "Enfoque de trampa",
-  "sidebar.mui.lab.treeView": "Vista de árbol",
-  "customizer.customiseSidebar": "Personaliza el tema",
-  "customizer.customiseSidebarText": "Personaliza tu tema con estas opciones.",
-  "customizer.sidebarMenuStyle": "Estilo de menú",
-  "wall.groupCall": "Llamada grupal",
-  "wall.videoCall": "Videollamada",
-  "wall.likeTeam": "Como equipo"
+  "sidebar.mui.lab.treeView": "Vista de árbol"
 }

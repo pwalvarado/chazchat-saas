@@ -4,7 +4,7 @@ import { Fonts } from '@crema/constants/AppEnums';
 import { getBreakPointsValue } from '@crema/helpers/Common';
 
 const withWidth = () => (WrappedComponent: any) =>
-  function (props: any) {
+  (props: any) =>{
     <WrappedComponent {...props} width="xs" />;
   };
 

@@ -1,5 +1,4 @@
 import React from 'react';
-import PropTypes from 'prop-types';
 import { Box } from '@mui/material';
 
 type Props = {
@@ -36,7 +35,3 @@ const TimelineContainer = ({ children }: Props) => {
 };
 
 export default TimelineContainer;
-
-TimelineContainer.propTypes = {
-  children: PropTypes.node.isRequired,
-};

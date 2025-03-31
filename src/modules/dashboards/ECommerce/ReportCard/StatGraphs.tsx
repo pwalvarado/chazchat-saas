@@ -1,6 +1,5 @@
 import React from 'react';
 import { Area, AreaChart, ResponsiveContainer, Tooltip, XAxis } from 'recharts';
-import PropTypes from 'prop-types';
 
 type Props = {
   id: number;
@@ -44,9 +43,3 @@ const StatGraphs = ({ id, data = [], strokeColor }: Props) => {
 };
 
 export default StatGraphs;
-
-StatGraphs.propTypes = {
-  data: PropTypes.array,
-  id: PropTypes.oneOfType([PropTypes.string, PropTypes.number]),
-  strokeColor: PropTypes.string,
-};

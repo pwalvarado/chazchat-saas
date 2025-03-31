@@ -48,7 +48,7 @@ const AppSidebar: React.FC<AppSidebarProps> = ({
                 py: 2,
                 height: 'calc(100vh - 70px) !important',
               }}
-              scrollToTop={false}
+              
             >
               <VerticalNav routesConfig={routesConfig} />
             </AppScrollbar>
@@ -70,7 +70,7 @@ const AppSidebar: React.FC<AppSidebarProps> = ({
                   height: 'calc(100vh - 188px) !important',
                 },
               }}
-              scrollToTop={false}
+              
             >
               <VerticalNav routesConfig={routesConfig} />
             </AppScrollbar>

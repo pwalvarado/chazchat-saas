@@ -1,5 +1,4 @@
 import React from 'react';
-import PropTypes from 'prop-types';
 import StatGraphs from './StatGraphs';
 import AppCard from '@crema/components/AppCard';
 import AppSelect from '@crema/components/AppSelect';
@@ -32,7 +31,3 @@ const HospitalActivity = ({ data = [] }: Props) => {
   );
 };
 export default HospitalActivity;
-
-HospitalActivity.propTypes = {
-  data: PropTypes.array,
-};

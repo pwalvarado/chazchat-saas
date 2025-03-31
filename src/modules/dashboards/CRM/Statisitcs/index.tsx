@@ -1,6 +1,5 @@
 import React from 'react';
 import GraphTabs from './GraphTabs';
-import PropTypes from 'prop-types';
 import AppCard from '@crema/components/AppCard';
 
 export const Statistics = ({ clientsData = [], incomeData = [], projectData = [] }) => {
@@ -12,9 +11,3 @@ export const Statistics = ({ clientsData = [], incomeData = [], projectData = []
 };
 
 export default Statistics;
-
-Statistics.propTypes = {
-  clientsData: PropTypes.array,
-  incomeData: PropTypes.array,
-  projectData: PropTypes.array,
-};

@@ -29,11 +29,11 @@ const ImgUpload = ({ uploadedFiles, setUploadedFiles }: Props) => {
     },
   });
   useEffect(() => {
-    setUploadedFiles(dropzone.acceptedFiles);
+    setUploadedFiles([...dropzone.acceptedFiles]);
   }, [dropzone.acceptedFiles]);
 
   const onDeleteUploadFile = (file: FileType) => {
-    dropzone.acceptedFiles.splice(dropzone.acceptedFiles.indexOf(file as File), 1);
+    [...dropzone.acceptedFiles].splice([...dropzone.acceptedFiles].indexOf(file as File), 1);
     setUploadedFiles([...dropzone.acceptedFiles]);
   };
 

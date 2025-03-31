@@ -1,7 +1,6 @@
 import React from 'react';
 import Box from '@mui/material/Box';
 import Avatar from '@mui/material/Avatar';
-import PropTypes from 'prop-types';
 import Rating from '@mui/material/Rating';
 
 import { alpha, styled } from '@mui/material/styles';
@@ -99,7 +98,3 @@ const BestSellersCell = ({ bestSeller }: Props) => {
 };
 
 export default BestSellersCell;
-
-BestSellersCell.propTypes = {
-  bestSeller: PropTypes.object.isRequired,
-};

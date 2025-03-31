@@ -1,6 +1,5 @@
 import React from 'react';
 import { Avatar, Box, Typography } from '@mui/material';
-import PropTypes from 'prop-types';
 import type { RecentContactType } from '@crema/types/models/dashboards/Crypto';
 
 type Props = {
@@ -36,7 +35,3 @@ const RecentContact = ({ recentContact }: Props) => {
 };
 
 export default RecentContact;
-
-RecentContact.propTypes = {
-  recentContact: PropTypes.object.isRequired,
-};

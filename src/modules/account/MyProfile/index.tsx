@@ -21,7 +21,7 @@ import Social from '../Social';
 import Notification from '../Notification';
 import { accountData } from '@crema/fakedb';
 
-function a11yProps(index: number) {
+const a11yProps=(index: number)=> {
   return {
     id: `simple-tab-${index}`,
     'aria-controls': `simple-tabpanel-${index}`,

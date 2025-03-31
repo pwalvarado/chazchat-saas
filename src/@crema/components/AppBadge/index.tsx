@@ -34,4 +34,4 @@ const AppBadge: React.FC<BadgeProps> = ({ count, color = 'secondary.main' }) => 
   );
 };
 
-export default React.memo(AppBadge);
+export default AppBadge;

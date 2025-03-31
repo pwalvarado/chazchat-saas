@@ -1,5 +1,4 @@
 import React from 'react';
-import PropTypes from 'prop-types';
 import { Box, useTheme } from '@mui/material';
 import { ThemeStyleRadius } from '@crema/constants/AppEnums';
 
@@ -48,7 +47,3 @@ const CardWrapper = ({ children, ...rest }: Props) => {
 };
 
 export default CardWrapper;
-
-CardWrapper.propTypes = {
-  children: PropTypes.node,
-};

@@ -2,7 +2,6 @@ import React from 'react';
 import AppCard from '@crema/components/AppCard';
 import { useIntl } from 'react-intl';
 import MarketingTable from './MarketingTable';
-import PropTypes from 'prop-types';
 import AppSelect from '@crema/components/AppSelect';
 import { MarketingCampaignType } from '@crema/types/models/dashboards/Ecommerce';
 
@@ -34,7 +33,3 @@ const MarketingCampaign = ({ marketingCampaign }: Props) => {
 };
 
 export default MarketingCampaign;
-
-MarketingCampaign.propTypes = {
-  marketingCampaign: PropTypes.array,
-};

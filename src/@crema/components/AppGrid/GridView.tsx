@@ -1,9 +1,9 @@
 import React, { CSSProperties, ReactNode, useEffect, useState } from 'react';
-import { useBottomScrollListener } from 'react-bottom-scroll-listener';
 import { Box, Theme, useTheme } from '@mui/material';
 import AppAnimateGroup from '../AppAnimateGroup';
 import { SxProps } from '@mui/system';
 import { useWidth } from '@crema/helpers/Common';
+import useBottomScrollListener from '@crema/hooks/useBottomScrollListener';
 
 type GridViewProps = {
   sx?: SxProps<Theme>;

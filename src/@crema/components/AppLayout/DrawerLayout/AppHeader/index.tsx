@@ -83,9 +83,9 @@ const AppHeader = ({ toggleNavCollapsed }: Props) => {
             minHeight: 40,
             position: 'relative',
             '& .searchRoot': {
-              position: { xs: 'absolute', sm: 'relative' },
-              right: { xs: 0, sm: 'auto' },
-              top: { xs: 0, sm: 'auto' },
+              position: { xs: 'relative' },
+              right: { xs: 'auto' },
+              top: { xs: 'auto' },
             },
           }}
         >

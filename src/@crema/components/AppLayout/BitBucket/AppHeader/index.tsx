@@ -29,7 +29,7 @@ const AppHeader = ({ toggleNavCollapsed }: Props) => {
             ml: 'auto',
           }}
         >
-          <SearchBar borderLight placeholder="Search…" />
+          <SearchBar placeholder="Search…" />
         </Box>
       </BitBucketHeaderWrapper>
     </Box>

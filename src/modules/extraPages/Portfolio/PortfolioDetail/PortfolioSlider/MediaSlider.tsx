@@ -1,5 +1,4 @@
 import React from 'react';
-import PropsTypes from 'prop-types';
 import { Box } from '@mui/material';
 
 type Props = {
@@ -45,7 +44,3 @@ const MediaSlider = ({ children }: Props) => {
 };
 
 export default MediaSlider;
-
-MediaSlider.propTypes = {
-  children: PropsTypes.node,
-};

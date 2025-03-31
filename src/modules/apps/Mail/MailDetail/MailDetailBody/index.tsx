@@ -12,7 +12,7 @@ type Props = {
   onUpdateSelectedMail: (data: MailType) => void;
 };
 
-function addObjectInMiddle(array: MessageType[], index: number, object: MessageType) {
+const addObjectInMiddle=(array: MessageType[], index: number, object: MessageType)=> {
   const newArray = new Array(array.length);
   for (let i = 0; i < array.length; i++) {
     newArray[i] = array[i];

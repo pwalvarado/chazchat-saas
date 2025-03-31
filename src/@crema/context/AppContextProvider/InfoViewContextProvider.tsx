@@ -1,5 +1,5 @@
 'use client';
-import React, { createContext, ReactNode, useCallback, useContext, useReducer } from 'react';
+import React, { createContext, ReactNode, useContext, useReducer } from 'react';
 import { contextReducer, InFoViewActions } from './InfoViewReducer';
 
 export type InfoViewData = {
@@ -40,17 +40,17 @@ type InfoViewContextProviderProps = {
 const InfoViewContextProvider: React.FC<InfoViewContextProviderProps> = (props) => {
   const [state, dispatch] = useReducer(contextReducer, ContextState, () => ContextState);
 
-  const fetchStart = useCallback(() => {
+  const fetchStart = () => {
     dispatch({ type: InFoViewActions.FETCH_STARTS });
-  }, []);
+  };
 
-  const fetchSuccess = useCallback(() => {
+  const fetchSuccess = () => {
     dispatch({ type: InFoViewActions.FETCH_SUCCESS });
-  }, []);
+  };
 
-  const fetchError = useCallback((error: string) => {
+  const fetchError = (error: string) => {
     dispatch({ type: InFoViewActions.SET_ERROR, payload: error });
-  }, []);
+  };
 
   const showMessage = (message: string) => {
     dispatch({ type: InFoViewActions.SET_MESSAGE, payload: message });

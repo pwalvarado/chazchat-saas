@@ -74,10 +74,10 @@ export const TodoContextProvider = ({ children }: Props) => {
 
   let folder: any;
   let label: any;
-  if (all.length === 2 && !+all[1]) {
+  if (all?.length === 2 && !+all[1]) {
     label = all[1];
-  } else if (all.length === 1) {
-    folder = all[0];
+  } else if (all?.length === 1) {
+    folder = all![0];
   }
   const [viewMode, setViewMode] = useState(ViewMode.List);
   const [{ apiData: labelList }] = useGetDataApi<LabelType[]>('/todo/labels');

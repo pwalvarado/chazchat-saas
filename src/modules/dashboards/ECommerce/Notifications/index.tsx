@@ -6,7 +6,6 @@ import MoreVertIcon from '@mui/icons-material/MoreVert';
 import AppScrollbar from '@crema/components/AppScrollbar';
 import NotificationCell from './NotificationCell';
 import AppList from '@crema/components/AppList';
-import PropTypes from 'prop-types';
 import { NotificationsType } from '@crema/types/models/dashboards/Ecommerce';
 
 type Props = {
@@ -47,7 +46,3 @@ const Notifications = (props: Props) => {
 };
 
 export default Notifications;
-
-Notifications.propTypes = {
-  notifications: PropTypes.array,
-};

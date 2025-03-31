@@ -4,7 +4,6 @@ import AppSelect from '@crema/components/AppSelect';
 import { useIntl } from 'react-intl';
 import StaticsGraph from './StaticsGraph';
 import { Box } from '@mui/material';
-import PropTypes from 'prop-types';
 import { HeathStaticsType } from '@crema/types/models/dashboards/HealthCare';
 
 type Props = {
@@ -79,7 +78,3 @@ const HealthStatics = ({ data }: Props) => {
 };
 
 export default HealthStatics;
-
-HealthStatics.propTypes = {
-  data: PropTypes.object,
-};
