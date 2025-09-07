@@ -1,0 +1,6 @@
+# name: Deploy & DX
+# description: Deploy, logging y productividad.
+
+- Variables por entorno (dev/preview/prod) sin mezclar.
+- Logs estructurados sin datos sensibles.
+- Scripts: `dev`, `build`, `start`, `lint`, `typecheck`, `test`, `e2e`.

@@ -1,4 +1,4 @@
-export function validateEnv() {
+export function assertEnv() {
   const requiredEnvVars = [
     'NEXT_PUBLIC_SUPABASE_URL',
     'NEXT_PUBLIC_SUPABASE_ANON_KEY',
@@ -15,4 +15,7 @@ export function validateEnv() {
       throw new Error(`Missing required environment variable: ${envVar}`);
     }
   }
-} 
+}
+
+// Alias for backwards compatibility
+export const validateEnv = assertEnv; 

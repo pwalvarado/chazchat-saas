@@ -1,0 +1,7 @@
+# name: Data Fetching & State
+# description: Obtención de datos y estado.
+
+- Lógica de datos en server (RSC/actions).
+- Cliente: hooks para estado local; global sólo cuando sea necesario.
+- Errores y vacíos: maneja `loading/empty/error/success`.
+- Streaming con `Suspense` cuando aporte a la UX.

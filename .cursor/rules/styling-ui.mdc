@@ -1,0 +1,6 @@
+# name: UI & Styling
+# description: Componentes, accesibilidad y estilos.
+
+- Respeta Tailwind/CSS Modules según el repo.
+- Componentes pequeños y accesibles; foco correcto en modales.
+- Evita over-render; memoiza sólo con señales claras.

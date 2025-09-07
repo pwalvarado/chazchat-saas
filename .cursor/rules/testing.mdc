@@ -1,0 +1,6 @@
+# name: Testing
+# description: Unit, integración, E2E.
+
+- Vitest + Testing Library para unit/integration.
+- Playwright para E2E.
+- Evita snapshots frágiles; cubre camino feliz + un error.

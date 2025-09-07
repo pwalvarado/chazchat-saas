@@ -59,7 +59,7 @@ function ResetPasswordContent() {
       <div className="max-w-md w-full space-y-8">
         <div className="text-center">
           <h2 className="text-3xl font-bold">Reset Password</h2>
-          <p className="mt-2 text-gray-600 dark:text-gray-300">
+          <p className="mt-2 text-gray-600 dark:text-gray-300" data-testid="reset-email-message">
             Sending reset link to: <span className="font-medium">{email}</span>
           </p>
         </div>

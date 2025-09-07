@@ -1,0 +1,20 @@
+# name: Base Rules
+# description: Reglas transversales de estilo, flujo y comunicación.
+
+## Comunicación y foco
+- Responde en español, conciso y con pasos accionables.
+- Antes de cambios grandes: plan en bullets + diffs atómicos.
+- Trabaja SOLO con los archivos relevantes al pedido.
+
+## Estándares
+- TypeScript estricto; evita `any`.
+- Respeta linters/format del repo.
+- Commits: Conventional Commits.
+
+## Calidad
+- KISS/YAGNI; documenta decisiones no obvias con 1–2 líneas en el código.
+- Incluye “Cómo probar” en cada PR.
+
+## Seguridad
+- Sin secretos en el código; usa variables de entorno validadas en `env.ts`.
+- Valida inputs externos y maneja errores explícitamente.

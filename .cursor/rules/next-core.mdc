@@ -1,0 +1,14 @@
+# name: Next.js Core
+# description: App Router, RSC y Server Actions.
+
+## RSC
+- `app/` es server-first; usa `use client` sólo si hay interactividad.
+- Evita pasar objetos pesados al cliente; serializa lo mínimo.
+
+## Server Actions
+- Úsalas para mutaciones simples; valida input en servidor.
+- Estados: pending/success/error y retorno mínimo.
+
+## Caching & Render
+- Elige: SSR (`no-store`), ISR (`revalidate:<seg>`), SSG.
+- Usa `fetch` con opciones de caché claras; evita re-fetch redundante.

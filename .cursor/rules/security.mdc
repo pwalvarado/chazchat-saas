@@ -1,0 +1,6 @@
+# name: Security & Env
+# description: Buenas prácticas de seguridad y variables.
+
+- Valida variables en `env.ts` al inicio.
+- `NEXT_PUBLIC_` sólo si algo debe estar en el cliente.
+- Configura CSP/headers si aplica; sanitiza HTML de usuarios.

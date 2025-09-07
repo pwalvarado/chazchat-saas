@@ -1,0 +1,6 @@
+# name: Deploy & Observabilidad
+# description: Vercel u otro hosting.
+
+- Centraliza URLs base en config.
+- Documenta invalidación de ISR (`revalidate` por tags/paths).
+- No hardcodees secretos ni dominios.

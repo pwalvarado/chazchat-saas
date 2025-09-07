@@ -1,0 +1,6 @@
+# name: Performance & Caching
+# description: Rendimiento en build y runtime.
+
+- Minimiza `use client`; mueve lógica al servidor.
+- Divide código por rutas/segmentos; `dynamic import()` para clientes pesados.
+- Usa `revalidate` y `tags` para invalidación selectiva.

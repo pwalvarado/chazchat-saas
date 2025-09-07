@@ -1,0 +1,14 @@
+# name: API Routes & Webhooks
+# description: Rutas en `app/api/*`, acciones y webhooks.
+
+## Diseño
+- Validación estricta y status codes correctos.
+- No expongas info sensible en errores.
+
+## Runtime
+- Edge para handlers livianos sin Node APIs.
+- Node (default) para I/O pesado o SDKs de Node.
+
+## Seguridad
+- AuthZ/AuthN antes de lógica de negocio.
+- Rate limit y verificación de firma en webhooks críticos.

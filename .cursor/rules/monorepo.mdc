@@ -1,0 +1,6 @@
+# name: Monorepo (Turborepo)
+# description: Patrones para apps/packages.
+
+- Reutiliza config (ESLint/TS/Prettier) desde `packages/*`.
+- Tareas cacheables y dependencias bien declaradas (turbo.json).
+- Evita acoplar apps; usa packages explícitos.
