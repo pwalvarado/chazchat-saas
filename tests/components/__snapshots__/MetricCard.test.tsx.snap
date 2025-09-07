@@ -1,0 +1,31 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`MetricCard > matches snapshot 1`] = `
+<div
+  class="bg-slate-50 rounded-lg p-4"
+>
+  <div
+    class="flex justify-center mb-2"
+  >
+    <div
+      data-testid="test-icon"
+    >
+      📊
+    </div>
+  </div>
+  <div
+    class="text-center"
+  >
+    <div
+      class="text-2xl font-bold text-slate-900"
+    >
+      42
+    </div>
+    <div
+      class="text-sm text-slate-600"
+    >
+      Test Metric
+    </div>
+  </div>
+</div>
+`;
